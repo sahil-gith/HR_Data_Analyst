@@ -1,0 +1,312 @@
+Employee_ID,Full_Name,Age,Gender,Department,Job_Role,Location,Hire_Date,Employment_Type,Annual_Salary_INR,Performance_Rating,Attendance_Percentage,Training_Hours,Promotion_Last_5_Years,Attrition_Status,Email
+EMP0001,Meera Das,23,Female,Marketing,Content Strategist,Lucknow,2024-07-28,Part-Time,565000,3,94.9,38,No,No,meera.das001@example.com
+ emp0002 , ISHITA KAPOOR ,34, m , hr ,HR Business Partner,Bengaluru,2025-01-12,contract ,412000,2,100,49,NO ,no , ISHITA.KAPOOR002@EXAMPLE.COM 
+EMP0003,Aarav Verma,42,Male,Finance,Accountant,Chennai,20-09-2018,Part-Time,719000,3,91.1,26,No,No,aarav.verma003@example.com
+EMP0004,Sana Rao,30,Male,IT,IT Support Specialist,Bengaluru,2025-05-07,Part-Time,912000,1,91.2,20,No,No,sana.rao004@example.com
+EMP0005,Kabir Mehta,,Female,IT,IT Support Specialist,Gurugram,2019-07-05,Contract,1016000,3,98.2,26,No,No,kabir.mehta005@example.com
+EMP0006,Rahul Joshi,39,Female,Sales,Sales Executive,Mumbai,2022-11-07,Full-Time,768000,4,88.0,43,Yes,Yes,rahul.joshi006@example.com
+ emp0007 , REYANSH KHAN ,24, m , hr ,Recruiter,Bengaluru,2017-04-05,Part time,540000,3,89.5,58, yes ,YES, REYANSH.KHAN007@EXAMPLE.COM 
+EMP0008,Kabir Khan,46,Female,Finance,Finance Manager,Bengaluru,2022-03-17,Part-Time,862000,3,100,38,Yes,No,kabir.khan008@example.com
+EMP0009,Karan Bose,57,Female,Human Resources,HR Executive,Pune,2021-12-05,Full-Time,509000,2,96.6,7,Yes,No,karan.bose009@example.com
+EMP0010,Arjun Sharma,43,Female,Human Resources,HR Business Partner,Pune,2018-02-22,Contract,531000,4,100,38,Yes,No,arjun.sharma010@example.com
+EMP0011,Aditya Das,44,Female,Operations,Operations Analyst,Gurugram,2021-10-11,Contract,619000,4,97.1%,31,Yes,Yes,aditya.das011@example.com
+EMP0012,Rahul Khan,31,,Finance,Financial Analyst,Lucknow,2017-01-24,Contract,870000,3,88.5,53,No,No,rahul.khan012@example.com
+EMP0013,Tara Singh,31,Female,Sales,Sales Executive,Bengaluru,2018-11-14,Full-Time,702000,4,94.2,9,Yes,No,tara.singh013@example.com
+ emp0014 , AISHA KHAN ,23,FEMALE,information technology,Software Engineer,Chennai,2024-10-06,Part time,878000,3,90.6,46, yes ,no , AISHA.KHAN014@EXAMPLE.COM 
+EMP0015,Kabir Verma,56,Non-binary,Operations,Operations Manager,Pune,2017-02-15,Contract,439000,4,92.1,58,Yes,No,kabir.verma015@example.com
+EMP0016,Ishita Das,,Female,IT,IT Support Specialist,Hyderabad,2020-07-01,Full-Time,995000,3,97.0,17,No,No,ishita.das016@example.com
+EMP0017,Kabir Malhotra,59,Male,Operations,Operations Manager,New Delhi,2017-05-31,Full-Time,609000,4,91.6,2,No,No,kabir.malhotra017@example.com
+EMP0018,Neha Iyer,28,Female,,Financial Analyst,Gurugram,2018-10-14,Part-Time,607000,2,93.5,47,Yes,No,neha.iyer018@example.com
+EMP0019,Aditya Mehta,26,Male,Marketing,Digital Marketing Analyst,Hyderabad,2025-05-13,Contract,494000,3,95.7,44,Yes,Yes,aditya.mehta019@example.com
+EMP0020,Neha Verma,27,Male,Sales,Sales Executive,New Delhi,2025-02-11,Part-Time,527000,5,89.8,35,No,No,neha.verma020@example.com
+ emp0021 , VIVAAN KAPOOR ,25,FEMALE,information technology,Data Analyst,Bengaluru,2023-12-21,contract ,975000,5,90.6,42,NO ,no , VIVAAN.KAPOOR021@EXAMPLE.COM 
+EMP0022,Neha Sharma,25,Female,Operations,Operations Analyst,Gurugram,2017-10-23,Contract,347000,3,97.3,36,No,No,neha.sharma022@example.com
+EMP0023,Priya Khan,33,Male,Marketing,Marketing Executive,Hyderabad,2026-06-10,Full-Time,629000,5,90.9,25,No,No,priya.khan023@example.com
+EMP0024,Ishita Joshi,27,Male,Human Resources,HR Business Partner,Mumbai,,Contract,642000,3,92.1,50,Yes,No,ishita.joshi024@example.com
+EMP0025,Tara Patel,51,Male,Finance,Financial Analyst,Mumbai,2026-04-01,Full-Time,701000,2,93.4,24,Yes,Yes,tara.patel025@example.com
+EMP0026,Meera Bose,42,Male,Human Resources,HR Business Partner,Bengaluru,2017-09-08,Contract,,4,88.2,6,No,No,meera.bose026@example.com
+EMP0027,Priya Sharma,50,Female,Marketing,Digital Marketing Analyst,Chennai,2022-11-04,Contract,588000,4,99.9,17,No,No,priya.sharma027@example.com
+EMP0028,Rahul Das,38,Female,Finance,Accountant,New Delhi,2017-04-11,Contract,862000,3,97.6,27,No,Yes,rahul.das028@example.com
+EMP0029,Rohan Singh,,Male,Human Resources,HR Business Partner,Mumbai,2024-03-06,Contract,599000,3,89.5,56,No,No,rohan.singh029@example.com
+EMP0030,Nisha Singh,40,Male,Operations,Operations Manager,Chennai,17-08-2020,Contract,547000,3,92.2,51,Yes,No,nisha.singh030@example.com
+EMP0031,Karan Kapoor,47,Male,Sales,Account Manager,Lucknow,2026-11-27,Contract,-50000,5,87.4,3,No,No,karan.kapoor031@example.com
+ emp0032 , VIVAAN SHARMA ,36,FEMALE,MARKETING,Digital Marketing Analyst,Mumbai,2018-08-01,FULL-TIME,456000,5,100,6,y,YES, VIVAAN.SHARMA032@EXAMPLE.COM 
+EMP0033,Ananya Mehta,59,Female,IT,,Mumbai,2025-08-03,Contract,1222000,5,94.8,18,No,No,ananya.mehta033@example.com
+EMP0034,Aarav Mehta,36,Male,Operations,Process Associate,Gurugram,2022-01-02,Contract,486000,3,94.6,45,Yes,No,aarav.mehta034@example.com
+EMP0035,Kabir Gupta,23,Male,Finance,Accountant,New Delhi,2026-09-06,Part-Time,565000,3,92.4,30,Yes,No,kabir.gupta035@example.com
+EMP0036,Diya Bose,38,Male,Operations,Process Associate,Chennai,2017-04-11,Part-Time,554000,3,96.2,29,Yes,No,diya.bose036@example.com
+EMP0037,Nisha Malhotra,24,Female,IT,Data Analyst,New Delhi,2025-09-15,Full-Time,1088000,4,91.5,42,Yes,No,nisha.malhotra037@example.com
+EMP0038,Meera Bose,23,Female,Human Resources,HR Business Partner,Bengaluru,2026-06-04,Contract,511000,,94.0,7,No,No,meera.bose038@example.com
+EMP0039,Vivaan Sharma,52,Male,IT,Software Engineer,New Delhi,2019-05-17,Full-Time,648000,5,90.4,22,Yes,No,vivaan.sharma039@example.com
+EMP0040,Tara Kapoor,17,Male,Operations,Process Associate,Bengaluru,2026-07-10,Full-Time,662000,5,92.9,53,No,No,tara.kapoor040@example.com
+EMP0041,Meera Verma,38,Male,Finance,Accountant,Chennai,2019-08-13,Full-Time,643000,3,83.7,50,Yes,No,meera.verma041@example.com
+EMP0042,Rohan Verma,26,Male,Marketing,Content Strategist,Pune,2018-12-31,Contract,663000,2,92.0,37,No,No,rohan.verma042@example.com
+EMP0043,Priya Rao,41,Male,IT,Data Analyst,New Delhi,2026-08-21,Part-Time,862000,3,,52,No,No,priya.rao043@example.com
+EMP0044,Ishita Sharma,59,,Human Resources,HR Business Partner,Lucknow,2026-10-09,Contract,491000,2,85.3,2,Yes,No,ishita.sharma044@example.com
+EMP0045,Karan Malhotra,57,Male,Marketing,Marketing Executive,Mumbai,2020-03-05,Full-Time,696000,2,96.7,20,Yes,No,karan.malhotra045@example.com
+EMP0046,Rahul Singh,49,Female,Human Resources,HR Business Partner,Lucknow,2023-08-26,Contract,573000,3,96.1,27,Yes,No,rahul.singh046@example.com
+ emp0047 , AISHA KHAN ,44, m ,MARKETING,Content Strategist,Mumbai,2026-04-21,full time,781000,3,91.9,37,y,YES, AISHA.KHAN047@EXAMPLE.COM 
+EMP0048,Priya Singh,51,Female,Finance,Finance Manager,Hyderabad,2019-09-08,Contract,785000,3,90.7,38,Yes,No,priya.singh048@example.com
+EMP0049,Tara Rao,47,Male,IT,Software Engineer,Gurugram,2018-08-29,Contract,1336000,4,89.3,27,Yes,No,tara.rao049@example.com
+EMP0050,Neha Khan,24,Female,IT,Data Analyst,Chennai,2022-05-05,Part-Time,"₹ 1,039,000",3,91.7,1,Yes,No,neha.khan050@example.com
+EMP0051,Aarav Singh,55,Female,Human Resources,HR Business Partner,Hyderabad,2018-04-17,Full-Time,552000,4,88.1,,No,No,aarav.singh051@example.com
+EMP0052,Reyansh Rao,48,Female,Sales,Sales Manager,Lucknow,2021-06-12,Part-Time,511000,4,85.6,17,No,No,reyansh.rao052@example.com
+EMP0053,Tara Gupta,50,Male,Human Resources,Recruiter,New Delhi,2024-10-04,Part-Time,707000,3,100,58,Yes,Yes,tara.gupta053@example.com
+EMP0054,Karan Joshi,,Female,IT,Data Analyst,Mumbai,2023-01-25,Part-Time,1095000,3,100,35,Yes,No,karan.joshi054@example.com
+EMP0055,Aisha Khan,57,Female,Sales,Sales Executive,Pune,2022-11-15,Part-Time,487000,4,100,52,No,No,aisha.khan055@example.com
+EMP0056,Meera Patel,36,Male,IT,Software Engineer,Bengaluru,2021-03-04,Part-Time,1116000,4,97.1,15,No,Yes,meera.patel056@example.com
+EMP0057,Priya Das,57,Female,Marketing,Marketing Executive,Pune,2026-03-04,Full-Time,678000,2,80.1,4,No,Yes,priya.das057@example.com
+EMP0058,Meera Malhotra,22,Male,Sales,Account Manager,Pune,2018-09-19,Contract,639000,3,95.7,33,No,No,meera.malhotra058@example.com
+EMP0059,Neha Mehta,37,Female,,Content Strategist,Gurugram,2025-12-26,Part-Time,418000,2,94.4,26,No,Yes,neha.mehta059@example.com
+EMP0060,Aisha Gupta,39,Female,Sales,Account Manager,Pune,2021-10-21,Contract,618000,3,100,10,No,No,aisha.gupta060@example.com
+EMP0061,Ananya Rao,51,Female,Finance,Accountant,Chennai,2021-05-30,Full-Time,473000,3,93.5,16,No,No,
+EMP0062,Karan Verma,26,Female,Finance,Finance Manager,Pune,2023-12-21,Contract,473000,3,93.2,51,No,No,karan.verma062@example.com
+EMP0063,Aditya Malhotra,,Male,Operations,Process Associate,Mumbai,2020-07-18,Contract,637000,2,89.8,23,Yes,Yes,aditya.malhotra063@example.com
+EMP0064,Dev Joshi,36,Female,Marketing,Marketing Executive,Mumbai,2021-06-14,Contract,595000,4,85.2,11,Yes,No,dev.joshi064@example.com
+EMP0065,Reyansh Kapoor,58,Male,Marketing,Marketing Executive,Bengaluru,2023-11-15,Full-Time,832000,3,93.7,11,Yes,No,reyansh.kapoor065@example.com
+EMP0066,Aisha Gupta,55,Male,Sales,Sales Manager,Mumbai,2025-07-20,Contract,581000,6,95.6,42,Yes,No,aisha.gupta066@example.com
+EMP0067,Aarav Das,39,Male,Sales,Sales Executive,New Delhi,2022-09-26,Part-Time,656000,3,92.1,47,No,No,aarav.das067@example.com
+ emp0068 , VIVAAN MISHRA ,48,FEMALE,MARKETING,Digital Marketing Analyst,Hyderabad,2023-03-13,Part time,500000,4,90.6,1,NO ,no , VIVAAN.MISHRA068@EXAMPLE.COM 
+EMP0069,Ishita Verma,46,Female,Operations,Operations Manager,Bengaluru,2017-08-03,Full-Time,684000,3,96.0,53,Yes,No,ishita.verma069@example.com
+EMP0070,Neha Joshi,25,Female,Sales,Sales Manager,Lucknow,2023-03-11,Part-Time,544000,3,97.8,47,No,No,neha.joshi070@example.com
+EMP0071,Diya Singh,26,Female,Finance,Financial Analyst,Mumbai,2017-06-13,Full-Time,794000,3,93.5,55,Yes,No,diya.singh071@example.com
+EMP0072,Aditya Mishra,36,Male,Marketing,Marketing Executive,Hyderabad,2021-03-18,Part-Time,441000,3,96.7,58,No,No,aditya.mishra072@example.com
+EMP0073,Ishita Bose,23,Female,Human Resources,Recruiter,Hyderabad,2020-02-03,Part-Time,485000,4,105,52,Yes,No,ishita.bose073@example.com
+EMP0074,Dev Sharma,42,Male,Sales,,Bengaluru,2017-02-19,Full-Time,986000,4,87.4,60,No,No,dev.sharma074@example.com
+EMP0075,Reyansh Patel,27,Male,Human Resources,HR Executive,Chennai,09-01-2025,Part-Time,502000,4,100,29,Yes,No,reyansh.patel075@example.com
+EMP0076,Aisha Sharma,42,Male,Finance,Financial Analyst,Mumbai,2020-06-17,Part-Time,524000,4,89.9,31,No,No,aisha.sharma076@example.com
+EMP0077,Karan Khan,,Male,Human Resources,HR Business Partner,Bengaluru,2022-06-30,Contract,599000,2,100,24,No,No,karan.khan077@example.com
+EMP0078,Reyansh Kapoor,22,Female,Marketing,Digital Marketing Analyst,Lucknow,2024-05-30,Part-Time,459000,4,90.7,54,Yes,Yes,reyansh.kapoor078@example.com
+EMP0079,Diya Singh,59,Male,IT,Data Analyst,Chennai,2026-03-04,Contract,805000,3,94.0,56,No,No,diya.singh079@example.com
+EMP0080,Aisha Kapoor,48,Female,Marketing,Digital Marketing Analyst,Chennai,2026-05-24,Full-Time,970000,3,85.4,28,Yes,No,aisha.kapoor080@example.com
+ emp0081 , KARAN MEHTA ,22,FEMALE,operations ,Operations Manager,Chennai,2019-12-21,FULL-TIME,528000,3,98.2,45,y,N, KARAN.MEHTA081@EXAMPLE.COM 
+EMP0082,Priya Khan,29,Female,Finance,Finance Manager,Bengaluru,2025-04-28,Contract,892000,3,89.7,42,Yes,No,priya.khan082@example.com
+EMP0083,Nisha Mishra,22,Male,IT,IT Support Specialist,Gurugram,2018-05-16,Full-Time,993000,4,90.5,51,Yes,No,nisha.mishra083@example.com
+EMP0084,Ananya Khan,51,Male,Sales,Account Manager,Hyderabad,2018-10-23,Full-Time,,2,90.2,37,No,No,ananya.khan084@example.com
+EMP0085,Sana Patel,45,Male,Sales,Account Manager,New Delhi,2017-06-04,Full-Time,744000,4,97.4%,9,Yes,No,sana.patel085@example.com
+EMP0086,Rohan Das,40,Female,Human Resources,Recruiter,Mumbai,2021-05-07,Full-Time,527000,3,90.0,60,Yes,No,rohan.das086@example.com
+EMP0087,Aisha Singh,43,Male,Finance,Finance Manager,New Delhi,2025-11-30,Part-Time,822000,3,93.5,-4,Yes,No,aisha.singh087@example.com
+EMP0088,Sana Joshi,38,Female,Operations,Process Associate,Chennai,2024-05-21,Part-Time,552000,3,95.1,0,Yes,No,sana.joshi088@example.com
+EMP0089,Nisha Joshi,48,Male,IT,Data Analyst,Pune,,Full-Time,800000,4,91.3,44,No,No,nisha.joshi089@example.com
+EMP0090,Ananya Bose,36,Female,Finance,Accountant,Chennai,2021-01-20,Part-Time,604000,3,96.2,27,Yes,No,ananya.bose090@example.com
+EMP0091,Reyansh Das,53,Male,Finance,Accountant,Hyderabad,2023-04-12,Full-Time,"₹ 737,000",5,82.0,41,No,No,reyansh.das091@example.com
+EMP0092,Rahul Mishra,32,,Marketing,Digital Marketing Analyst,Lucknow,2025-09-03,Contract,494000,5,92.9,18,No,No,rahul.mishra092@example.com
+EMP0093,Rahul Das,38,Male,Marketing,Content Strategist,Bengaluru,2018-05-08,Full-Time,663000,4,95.2,37,Yes,No,rahul.das093@example.com
+EMP0094,Ananya Iyer,56,Male,Marketing,Digital Marketing Analyst,Bengaluru,2023-10-13,Part-Time,469000,3,92.8,35,Yes,No,ananya.iyer094@example.com
+EMP0095,Aisha Sharma,58,Female,Sales,Sales Executive,Hyderabad,2025-09-29,Contract,763000,2,91.7,58,Yes,No,aisha.sharma095@example.com
+ emp0096 , DIYA KAPOOR ,56, m ,operations ,Operations Analyst,Mumbai,2018-12-08,FULL-TIME,470000,3,87.2,15, yes ,no , DIYA.KAPOOR096@EXAMPLE.COM 
+EMP0097,Sana Das,35,Male,Operations,Operations Manager,Bengaluru,2022-05-28,Contract,598000,3,98.3,14,No,No,sana.das097@example.com
+EMP0098,Nisha Verma,53,Male,Finance,Financial Analyst,Mumbai,2020-05-09,Full-Time,752000,,98.3,35,No,Yes,nisha.verma098@example.com
+EMP0099,Dev Mishra,49,Male,Marketing,Digital Marketing Analyst,Chennai,2026-07-02,Part-Time,416000,3,99.0,58,No,No,dev.mishra099@example.com
+EMP0100,Nisha Das,29,Male,Sales,Account Manager,Chennai,2018-12-27,Full-Time,722000,3,98.7,45,Yes,No,nisha.das100@example.com
+EMP0101,Diya Verma,,Male,Marketing,Content Strategist,Pune,2023-03-03,Full-Time,640000,4,90.4,16,Yes,No,diya.verma101@example.com
+EMP0102,Aisha Gupta,43,Female,Finance,Financial Analyst,Pune,2025-05-08,Part-Time,399000,2,95.5,15,Yes,No,aisha.gupta102@example.com
+EMP0103,Tara Rao,40,Male,Operations,Operations Analyst,Bengaluru,2017-04-13,Contract,733000,4,94.1,38,Yes,No,tara.rao103@example.com
+EMP0104,Dev Gupta,50,Male,Operations,Operations Analyst,Chennai,2018-11-14,Full-Time,555000,2,92.6,29,No,No,dev.gupta104@example.com
+EMP0105,Diya Joshi,50,Female,,Sales Manager,Chennai,2023-11-09,Part-Time,806000,5,86.9,49,No,No,diya.joshi105@example.com
+EMP0106,Priya Gupta,50,Female,IT,Data Analyst,Bengaluru,2024-07-19,Part-Time,984000,1,88.7,23,No,No,priya.gupta106@example.com
+EMP0107,Rohan Iyer,30,Male,Human Resources,Recruiter,Hyderabad,2020-05-04,Full-Time,639000,4,89.7,34,Yes,No,rohan.iyer107@example.com
+EMP0108,Priya Joshi,50,Male,Human Resources,HR Business Partner,New Delhi,2017-03-13,Full-Time,691000,4,86.4,30,No,No,priya.joshi108@example.com
+EMP0109,Neha Sharma,40,Male,Finance,Financial Analyst,Bengaluru,2020-05-31,Full-Time,403000,4,91.0,50,Yes,No,neha.sharma109@example.com
+EMP0110,Meera Sharma,56,Female,Finance,Finance Manager,New Delhi,2026-05-11,Full-Time,624000,4,88.5,53,No,No,meera.sharma110@example.com
+EMP0111,Rahul Malhotra,24,Female,Operations,Operations Manager,Gurugram,2019-09-14,Part-Time,593000,4,96.5,35,Yes,No,rahul.malhotra111@example.com
+EMP0112,Rohan Gupta,72,Non-binary,IT,IT Support Specialist,Hyderabad,2026-11-02,Contract,396000,5,97.6,4,Yes,No,rohan.gupta112@example.com
+ emp0113 , VIVAAN DAS ,46, m ,MARKETING,Marketing Executive,Mumbai,2023-05-01,full time,408000,4,98.5,14,y,YES, VIVAAN.DAS113@EXAMPLE.COM 
+EMP0114,Aisha Mishra,22,Female,IT,IT Support Specialist,Pune,2026-07-16,Part-Time,1036000,2,93.8,15,Yes,No,aisha.mishra114@example.com
+EMP0115,Nisha Kapoor,42,Male,Finance,Finance Manager,New Delhi,2019-08-07,Contract,945000,4,99.1,33,Yes,No,nisha.kapoor115@example.com
+EMP0116,Rahul Mishra,38,Female,Marketing,Digital Marketing Analyst,Chennai,2018-04-27,Contract,510000,5,,56,Yes,No,rahul.mishra116@example.com
+EMP0117,Ishita Bose,50,Female,Finance,Finance Manager,Pune,2018-03-26,Contract,763000,5,89.3,5,Yes,No,ishita.bose117@example.com
+EMP0118,Diya Sharma,48,Female,IT,Software Engineer,Gurugram,2021-03-18,Part-Time,659000,4,95.6,28,Yes,No,diya.sharma118@example.com
+EMP0119,Vivaan Verma,44,Female,Operations,Process Associate,Mumbai,2021-08-03,Full-Time,0,5,97.1,0,Yes,No,vivaan.verma119@example.com
+EMP0120,Nisha Rao,25,Male,Sales,Sales Manager,Mumbai,2018-01-11,Contract,396000,2,95.8,11,No,Yes,nisha.rao120@example.com
+EMP0121,Sana Mehta,24,Male,Marketing,Content Strategist,Pune,2018-12-20,Part-Time,734000,4,93.3,5,No,No,sana.mehta121@example.com
+EMP0122,Aisha Joshi,36,Male,Operations,Process Associate,Pune,2026-08-09,Contract,613000,3,91.0,31,No,No,aisha.joshi122@example.com
+EMP0123,Priya Gupta,39,Female,Sales,Sales Manager,Hyderabad,2023-05-01,Contract,684000,3,90.9,60,Yes,No,priya.gupta123@example.com
+EMP0124,Priya Das,35,Female,Sales,Sales Executive,Chennai,2018-07-05,Full-Time,647000,4,90.7,3,No,No,priya.das124@example.com
+EMP0125,Nisha Gupta,21,Female,Operations,Operations Analyst,New Delhi,2017-01-24,Full-Time,718000,3,89.0,1,Yes,No,nisha.gupta125@example.com
+EMP0126,Nisha Das,33,Female,Marketing,Marketing Executive,New Delhi,2019-05-12,Full-Time,,3,94.0,31,No,No,nisha.das126@example.com
+EMP0127,Meera Patel,38,Male,Finance,Finance Manager,Bengaluru,2019-10-17,Full-Time,632000,4,92.5,14,Yes,Yes,meera.patel127@example.com
+EMP0128,Aditya Mehta,36,Male,Human Resources,HR Executive,Bengaluru,2024-04-28,Part-Time,739000,3,91.4,42,Yes,No,aditya.mehta128@example.com
+ emp0129 , AARAV KAPOOR ,45,FEMALE,operations ,Operations Manager,Chennai,2018-04-16,FULL-TIME,663000,3,83.0,32,y,N, AARAV.KAPOOR129@EXAMPLE.COM 
+EMP0130,Aditya Singh,39,Male,Finance,Financial Analyst,Gurugram,2026-07-30,Contract,826000,4,88.9,39,Yes,No,aditya.singh130@example.com
+EMP0131,Aditya Sharma,55,Male,Human Resources,Recruiter,Chennai,2022-02-18,Full-Time,571000,2,97.1,33,Yes,Yes,aditya.sharma131@example.com
+EMP0132,Rahul Sharma,40,Female,Sales,Sales Manager,Bengaluru,14-03-2018,Part-Time,719000,3,92.1,14,No,No,rahul.sharma132@example.com
+EMP0133,Aisha Patel,49,Male,Human Resources,HR Business Partner,Mumbai,2021-06-24,Contract,407000,4,97.4,9,Yes,No,aisha.patel133@example.com
+EMP0134,Vivaan Gupta,59,Male,Marketing,Content Strategist,Hyderabad,2017-07-23,Part-Time,759000,3,91.4,,No,Yes,vivaan.gupta134@example.com
+EMP0135,Arjun Khan,30,Female,Human Resources,Recruiter,Bengaluru,2022-09-07,Part-Time,624000,4,91.4,58,No,Yes,arjun.khan135@example.com
+EMP0136,Dev Kapoor,54,Female,Human Resources,HR Executive,Gurugram,2020-12-18,Part-Time,468000,4,83.1,17,No,No,dev.kapoor136@example.com
+EMP0137,Meera Malhotra,55,Male,Human Resources,HR Executive,Pune,2023-03-31,Full-Time,567000,5,96.5,12,No,No,meera.malhotra137@example.com
+EMP0138,Sana Rao,51,Male,Finance,Finance Manager,New Delhi,2022-11-06,Full-Time,463000,3,94.8,50,Yes,No,sana.rao138@example.com
+EMP0139,Nisha Patel,59,Male,Marketing,,New Delhi,2024-11-15,Contract,440000,3,83.8,24,No,No,nisha.patel139@example.com
+EMP0140,Neha Khan,37,Female,Human Resources,HR Executive,Hyderabad,2017-12-03,Part-Time,436000,3,91.6,9,No,No,neha.khan140@example.com
+EMP0141,Vivaan Singh,27,Male,Operations,Process Associate,Bengaluru,2019-08-12,Part-Time,633000,3,93.8,30,No,No,vivaan.singh141@example.com
+EMP0142,Aditya Das,42,Male,Sales,Sales Manager,Hyderabad,2024-07-30,Full-Time,782000,2,99.6,50,Yes,No,aditya.das142@example.com
+EMP0143,Karan Verma,21,Male,Human Resources,HR Executive,Mumbai,2024-12-22,Full-Time,443000,3,85.3%,9,No,No,karan.verma143@example.com
+EMP0144,Nisha Iyer,,Female,Human Resources,Recruiter,Hyderabad,2018-08-26,Part-Time,492000,3,94.8,37,Yes,No,nisha.iyer144@example.com
+EMP0145,Priya Patel,22,Female,Sales,Account Manager,Gurugram,2025-10-02,Part-Time,683000,3,92.4,30,Yes,No,priya.patel145@example.com
+EMP0146,Neha Singh,23,Male,IT,IT Support Specialist,Hyderabad,2023-06-09,Full-Time,1539000,3,97.2,14,No,No,neha.singh146@example.com
+EMP0147,Aisha Verma,36,Male,Marketing,Digital Marketing Analyst,Gurugram,2017-05-12,Contract,456000,5,97.8,24,Yes,No,aisha.verma147@example.com
+EMP0148,Diya Sharma,36,Non-binary,Operations,Process Associate,Mumbai,2024-08-25,Contract,539000,,88.2,21,No,No,diya.sharma148@example.com
+EMP0149,Rohan Patel,43,Male,Sales,Account Manager,Chennai,2026-10-03,Contract,619000,3,91.3,24,No,No,rohan.patel149@example.com
+EMP0150,Karan Khan,48,Male,Sales,Sales Manager,Mumbai,2021-10-07,Full-Time,464000,3,90.2,57,No,No,karan.khan150@example.com
+ emp0151 , DEV BOSE ,36,FEMALE, hr ,HR Executive,New Delhi,2023-08-28,full time,610000,3,96.4,2,y, y , DEV.BOSE151@EXAMPLE.COM 
+EMP0152,Diya Joshi,43,Male,Sales,Sales Executive,Mumbai,2020-06-20,Contract,688000,3,93.3,9,Yes,No,diya.joshi152@example.com
+EMP0153,Tara Singh,26,Female,Human Resources,HR Executive,Pune,2021-10-27,Contract,529000,3,86.5,22,No,No,tara.singh153@example.com
+EMP0154,Aisha Iyer,54,Non-binary,Marketing,Digital Marketing Analyst,Bengaluru,2019-03-18,Contract,738000,3,90.8,52,Yes,No,aisha.iyer154@example.com
+EMP0155,Ishita Rao,52,Male,Finance,Finance Manager,Gurugram,2023-06-13,Part-Time,653000,1,93.3,49,Yes,No,ishita.rao155@example.com
+EMP0156,Arjun Bose,23,Female,Finance,Financial Analyst,Mumbai,,Part-Time,455000,3,92.4,55,No,Yes,arjun.bose156@example.com
+EMP0157,Vivaan Khan,34,Female,Operations,Process Associate,Lucknow,2020-07-29,Full-Time,839000,3,91.1,52,No,No,vivaan.khan157@example.com
+EMP0158,Ishita Gupta,35,Male,Finance,Financial Analyst,Hyderabad,2017-03-09,Part-Time,725000,4,99.1,0,No,Yes,ishita.gupta158@example.com
+EMP0159,Sana Bose,57,Female,Sales,Sales Executive,Pune,2025-07-01,Full-Time,781000,0,93.2,54,Yes,No,sana.bose159@example.com
+EMP0160,Priya Bose,43,Female,Sales,Sales Executive,Hyderabad,2022-07-25,Full-Time,628000,4,83.5,55,Yes,No,priya.bose160@example.com
+EMP0161,Arjun Singh,31,Female,Operations,Operations Manager,Lucknow,2021-10-24,Contract,550000,4,100,11,No,No,arjun.singh161@example.com
+EMP0162,Meera Patel,38,Male,Human Resources,Recruiter,Chennai,2026-08-30,Part-Time,438000,4,92.6,48,No,Yes,meera.patel162@example.com
+EMP0163,Tara Bose,36,,IT,Data Analyst,Hyderabad,2023-01-04,Part-Time,710000,3,92.8,19,No,No,tara.bose163@example.com
+EMP0164,Meera Malhotra,46,Male,Human Resources,HR Business Partner,New Delhi,2023-09-03,Contract,451000,3,97.4,51,Yes,Yes,meera.malhotra164@example.com
+EMP0165,Sana Khan,29,Female,Sales,Account Manager,New Delhi,2022-06-10,Contract,609000,3,88.5,17,Yes,No,sana.khan165@example.com
+EMP0166,Tara Gupta,32,Female,Marketing,Content Strategist,Bengaluru,2018-06-08,Part-Time,794000,2,92.1,7,Yes,No,tara.gupta166@example.com
+EMP0167,Nisha Patel,49,Female,Human Resources,HR Executive,Bengaluru,2026-07-20,Contract,"₹ 355,000",4,100,4,No,No,nisha.patel167@example.com
+EMP0168,Aditya Singh,30,Male,Sales,Sales Manager,Mumbai,2020-07-15,Full-Time,902000,4,100,54,No,No,aditya.singh168@example.com
+EMP0169,Ishita Rao,44,Male,Sales,Sales Executive,Gurugram,2021-01-26,Full-Time,512000,3,95.0,56,Yes,Yes,ishita.rao169@example.com
+EMP0170,Tara Khan,21,Female,Sales,Sales Manager,Gurugram,2025-03-03,Full-Time,621000,3,93.9,6,Yes,No,tara.khan170@example.com
+EMP0171,Kabir Malhotra,49,Male,IT,Data Analyst,Lucknow,2017-03-30,Full-Time,,3,93.5,45,No,No,kabir.malhotra171@example.com
+EMP0172,Aisha Joshi,46,Female,Human Resources,HR Executive,Chennai,2019-04-09,Part-Time,429000,3,94.4,43,Yes,No,aisha.joshi172@example.com
+EMP0173,Neha Verma,51,Male,Sales,Sales Executive,Mumbai,2024-06-22,Contract,809000,5,91.5,47,Yes,No,
+EMP0174,Reyansh Bose,37,Female,Human Resources,HR Business Partner,Chennai,2023-03-27,Contract,499000,4,89.5,22,Yes,No,reyansh.bose174@example.com
+EMP0175,Ishita Joshi,31,Male,Finance,Financial Analyst,Hyderabad,2024-11-10,Contract,610000,1,83.0,29,Yes,No,ishita.joshi175@example.com
+EMP0176,Arjun Khan,49,Male,Finance,Finance Manager,Mumbai,2021-02-10,Full-Time,817000,1,86.0,32,Yes,No,arjun.khan176@example.com
+ emp0177 , MEERA MALHOTRA ,32, m , hr ,HR Business Partner,Chennai,2025-09-15,full time,446000,4,91.7,38, yes ,no , MEERA.MALHOTRA177@EXAMPLE.COM 
+EMP0178,Ananya Malhotra,51,Female,Operations,Operations Analyst,Lucknow,2018-12-09,Full-Time,484000,5,93.4,26,Yes,No,ananya.malhotra178@example.com
+EMP0179,Neha Joshi,48,Female,Human Resources,Recruiter,Gurugram,2021-06-28,Contract,360000,5,91.0,18,No,No,neha.joshi179@example.com
+EMP0180,Diya Khan,48,Male,IT,Data Analyst,Pune,2022-01-10,Contract,1153000,4,92.9,21,Yes,No,diya.khan180@example.com
+EMP0181,Tara Khan,25,Female,Sales,Account Manager,Chennai,2019-12-13,Contract,828000,4,97.9,21,Yes,No,tara.khan181@example.com
+EMP0182,Rohan Patel,47,Female,Marketing,Digital Marketing Analyst,New Delhi,2023-03-20,Contract,609000,4,-7,53,Yes,No,rohan.patel182@example.com
+EMP0183,Karan Bose,56,Male,Finance,Financial Analyst,New Delhi,2019-05-01,Full-Time,733000,3,88.5,52,No,Yes,karan.bose183@example.com
+EMP0184,Reyansh Kapoor,45,Female,Sales,Sales Executive,Chennai,2021-05-10,Full-Time,550000,3,,13,No,No,reyansh.kapoor184@example.com
+EMP0185,Vivaan Das,21,Male,Marketing,Content Strategist,Gurugram,2020-12-01,Part-Time,616000,3,100,52,Yes,No,vivaan.das185@example.com
+EMP0186,Rohan Khan,23,Female,Human Resources,Recruiter,Pune,2025-03-25,Full-Time,473000,3,92.3,48,No,No,rohan.khan186@example.com
+EMP0187,Reyansh Gupta,39,Male,Sales,Sales Manager,New Delhi,2019-07-01,Full-Time,692000,5,98.2,44,Yes,No,reyansh.gupta187@example.com
+EMP0188,Kabir Iyer,,Male,Finance,Finance Manager,Hyderabad,2026-05-12,Full-Time,975000,3,92.0,42,No,No,kabir.iyer188@example.com
+EMP0189,Sana Joshi,31,Male,IT,Software Engineer,Pune,2020-07-07,Contract,931000,2,94.2,54,No,No,sana.joshi189@example.com
+EMP0190,Aarav Sharma,52,Female,Operations,Process Associate,Gurugram,2025-01-05,Contract,571000,3,96.6,2,No,No,aarav.sharma190@example.com
+EMP0191,Reyansh Das,51,Female,Marketing,Content Strategist,Gurugram,2021-03-29,Contract,645000,4,92.0,53,No,No,reyansh.das191@example.com
+EMP0192,Aditya Patel,53,Female,Operations,Operations Manager,New Delhi,2023-12-06,Part-Time,772000,2,84.6,59,Yes,No,aditya.patel192@example.com
+EMP0193,Aditya Rao,37,Female,,IT Support Specialist,Gurugram,2025-12-15,Full-Time,903000,4,88.4,43,No,No,aditya.rao193@example.com
+EMP0194,Aisha Das,47,Female,Marketing,Marketing Executive,Bengaluru,2019-09-09,Full-Time,437000,5,92.7,11,Yes,No,aisha.das194@example.com
+EMP0195,Neha Gupta,57,Male,IT,Software Engineer,Pune,2017-08-03,Contract,1115000,4,97.4,29,Yes,No,neha.gupta195@example.com
+EMP0196,Aditya Sharma,58,Male,Finance,Financial Analyst,Gurugram,2020-09-15,Contract,835000,4,88.7,,Yes,No,aditya.sharma196@example.com
+EMP0197,Tara Verma,36,Female,Finance,Financial Analyst,Pune,2019-12-18,Part-Time,596000,5,100,50,No,No,tara.verma197@example.com
+EMP0198,Rahul Bose,31,Female,Human Resources,HR Business Partner,Bengaluru,2022-02-20,Contract,529000,3,87.9,49,Yes,No,rahul.bose198@example.com
+EMP0199,Priya Patel,39,Female,Finance,Accountant,Hyderabad,2020-07-19,Full-Time,813000,4,94.0,30,Yes,No,priya.patel199@example.com
+EMP0200,Aarav Khan,30,Male,Marketing,Content Strategist,New Delhi,2019-06-02,Contract,594000,3,100,32,No,Yes,aarav.khan200@example.com
+ emp0201 , ISHITA PATEL ,42,FEMALE, sales,Sales Manager,Mumbai,2025-02-22,contract ,848000,4,89.9,14, yes , y , ISHITA.PATEL201@EXAMPLE.COM 
+EMP0202,Reyansh Khan,thirty,Female,Marketing,Content Strategist,Bengaluru,2026-11-29,Full-Time,530000,3,92.9,25,No,Yes,reyansh.khan202@example.com
+EMP0203,Meera Malhotra,34,Male,Human Resources,HR Business Partner,Chennai,2020-01-18,Full-Time,441000,3,95.8,8,No,No,meera.malhotra203@example.com
+EMP0204,Aisha Gupta,33,Male,Operations,Process Associate,Hyderabad,2023-10-20,Part-Time,440000,3,95.5,35,No,No,aisha.gupta204@example.com
+EMP0205,Ananya Singh,31,Male,Marketing,Digital Marketing Analyst,Lucknow,2026-09-28,Full-Time,,4,92.4,32,No,No,ananya.singh205@example.com
+EMP0206,Arjun Mehta,23,Male,Human Resources,Recruiter,Hyderabad,07-03-2024,Contract,358000,4,95.0,18,No,No,arjun.mehta206@example.com
+EMP0207,Kabir Gupta,32,Male,Marketing,Digital Marketing Analyst,Lucknow,2021-10-15,Full-Time,749000,1,92.6,45,Yes,No,kabir.gupta207@example.com
+EMP0208,Tara Singh,23,Female,Operations,Process Associate,Lucknow,2020-08-30,Contract,417000,4,88.9,46,No,No,tara.singh208@example.com
+EMP0209,Aarav Mishra,37,Female,Operations,Operations Analyst,Pune,2017-02-14,Contract,475000,2,91.5,20,No,Yes,aarav.mishra209@example.com
+EMP0210,Ishita Joshi,38,Male,Human Resources,,Mumbai,2020-10-31,Contract,524000,2,92.1,5,Yes,Yes,ishita.joshi210@example.com
+EMP0211,Reyansh Mishra,59,Male,Marketing,Content Strategist,Hyderabad,2022-04-20,Contract,757000,4,89.1,36,No,No,reyansh.mishra211@example.com
+EMP0212,Karan Rao,30,Female,Human Resources,HR Executive,New Delhi,2019-07-02,Full-Time,654000,4,96.0,47,Yes,No,karan.rao212@example.com
+EMP0213,Neha Mishra,58,Female,Sales,Account Manager,Gurugram,2024-02-11,Contract,579000,4,85.3,19,No,No,neha.mishra213@example.com
+EMP0214,Rahul Malhotra,53,Male,Marketing,Content Strategist,Pune,2023-08-17,Full-Time,694000,3,97.1,32,No,No,rahul.malhotra214@example.com
+EMP0215,Aisha Singh,40,Female,Operations,Operations Manager,Gurugram,2020-10-16,Full-Time,509000,3,88.4,35,No,No,aisha.singh215@example.com
+EMP0216,Meera Rao,48,Female,Operations,Operations Analyst,Mumbai,2024-04-04,Part-Time,622000,3,91.4,250,Yes,No,meera.rao216@example.com
+EMP0217,Sana Rao,31,,IT,IT Support Specialist,Lucknow,2025-09-08,Full-Time,739000,4,90.4,7,No,No,sana.rao217@example.com
+EMP0218,Ishita Malhotra,27,Female,Operations,Operations Analyst,New Delhi,2018-12-02,Full-Time,586000,3,96.7,36,No,No,ishita.malhotra218@example.com
+EMP0219,Nisha Rao,55,Female,Sales,Account Manager,Bengaluru,2023-10-29,Full-Time,474000,3,93.8,53,No,No,nisha.rao219@example.com
+EMP0220,Rahul Rao,27,Male,IT,Software Engineer,Mumbai,2022-09-05,Full-Time,975000,3,96.8%,0,Yes,No,rahul.rao220@example.com
+EMP0221,Aarav Joshi,37,Female,Sales,Sales Manager,Chennai,2018-08-27,Part-Time,539000,3,88.1,27,Yes,No,aarav.joshi221@example.com
+EMP0222,Vivaan Kapoor,59,Female,Operations,Operations Analyst,New Delhi,2020-05-25,Part-Time,748000,,79.6,7,No,No,vivaan.kapoor222@example.com
+EMP0223,Arjun Kapoor,46,Male,Finance,Financial Analyst,Bengaluru,2022-01-04,Part-Time,519000,3,84.7,38,Yes,No,arjun.kapoor223@example.com
+EMP0224,Ananya Bose,29,Female,IT,Software Engineer,Mumbai,2024-08-23,Full-Time,1182000,2,92.2,38,No,No,ananya.bose224@example.com
+EMP0225,Rohan Verma,55,Female,Sales,Sales Manager,Gurugram,2024-10-04,Contract,726000,3,94.7,47,Yes,No,rohan.verma225@example.com
+EMP0226,Sana Malhotra,39,Female,Operations,Process Associate,New Delhi,2026-02-08,Part-Time,614000,3,92.3,54,Yes,No,sana.malhotra226@example.com
+EMP0227,Tara Das,43,Female,Marketing,Content Strategist,Pune,2026-08-16,Contract,679000,2,92.2,41,Yes,No,tara.das227@example.com
+ emp0228 , PRIYA MISHRA ,27, m , sales,Sales Executive,Mumbai,2018-09-29,contract ,567000,3,92.4,49,NO ,N, PRIYA.MISHRA228@EXAMPLE.COM 
+EMP0229,Tara Singh,59,Female,Marketing,Content Strategist,Lucknow,2018-03-05,Contract,1020000,3,90.9,28,Yes,No,tara.singh229@example.com
+EMP0230,Neha Mishra,29,Male,Operations,Operations Analyst,Chennai,2022-09-22,Full-Time,not disclosed,3,89.6,54,Yes,No,neha.mishra230@example.com
+EMP0231,Ananya Sharma,37,Male,Operations,Operations Manager,Bengaluru,2021-08-25,Part-Time,547000,2,93.1,36,No,No,ananya.sharma231@example.com
+EMP0232,Tara Bose,,Female,Finance,Finance Manager,Bengaluru,2024-12-10,Full-Time,923000,4,87.3,14,Yes,No,tara.bose232@example.com
+EMP0233,Karan Mehta,37,Female,Operations,Operations Analyst,New Delhi,2023-01-20,Part-Time,448000,2,93.3,16,Yes,No,karan.mehta233@example.com
+EMP0234,Meera Bose,50,Male,IT,IT Support Specialist,Bengaluru,2023-03-09,Full-Time,1216000,3,99.4,39,Yes,No,meera.bose234@example.com
+EMP0235,Neha Khan,55,Male,Finance,Accountant,Lucknow,2025-09-07,Part-Time,669000,2,91.7,36,Yes,No,neha.khan235@example.com
+EMP0236,Diya Mehta,25,Female,Marketing,Content Strategist,New Delhi,2024-01-12,Full-Time,392000,3,91.8,23,No,Yes,diya.mehta236@example.com
+EMP0237,Tara Mishra,39,Male,Operations,Process Associate,Mumbai,2025-02-09,Full-Time,673000,4,92.4,20,Yes,No,tara.mishra237@example.com
+EMP0238,Karan Joshi,48,Female,Sales,Sales Executive,Gurugram,2019-04-03,Part-Time,865000,5,,40,Yes,No,karan.joshi238@example.com
+EMP0239,Karan Das,23,Male,IT,Data Analyst,New Delhi,2022-11-28,Full-Time,854000,3,87.6,56,No,No,karan.das239@example.com
+EMP0240,Vivaan Das,31,Female,Human Resources,Recruiter,Mumbai,2019-08-01,Contract,323000,5,99.4,41,Yes,No,vivaan.das240@example.com
+EMP0241,Rohan Singh,21,Female,Sales,Sales Executive,New Delhi,,Full-Time,852000,4,96.1,52,No,No,rohan.singh241@example.com
+EMP0242,Aisha Verma,59,Female,Human Resources,HR Executive,Hyderabad,2026-03-04,Full-Time,618000,5,96.2,48,Yes,No,aisha.verma242@example.com
+EMP0243,Priya Patel,39,Male,Finance,Accountant,Mumbai,2023-05-25,Part-Time,721000,1,92.0,35,No,Yes,priya.patel243@example.com
+EMP0244,Reyansh Malhotra,46,Male,Operations,Operations Manager,Pune,2019-03-31,Full-Time,574000,excellent,91.2,55,No,No,reyansh.malhotra244@example.com
+EMP0245,Sana Bose,41,Male,Finance,Financial Analyst,Mumbai,2024-12-27,Full-Time,447000,3,89.8,33,No,No,sana.bose245@example.com
+EMP0246,Sana Mehta,44,Male,IT,IT Support Specialist,Hyderabad,2022-07-31,Full-Time,989000,4,94.1,26,No,Yes,sana.mehta246@example.com
+EMP0247,Tara Das,51,Male,IT,Data Analyst,New Delhi,2023-01-15,Full-Time,957000,4,91.9,39,No,No,
+EMP0248,Aarav Singh,35,Male,Marketing,Digital Marketing Analyst,Lucknow,2022-12-30,Contract,724000,3,100,20,Yes,No,aarav.singh248@example.com
+ emp0249 , NEHA DAS ,28,FEMALE,FINANCE ,Finance Manager,Gurugram,2022-08-31,FULL-TIME,550000,2,100,49,NO ,N, NEHA.DAS249@EXAMPLE.COM 
+EMP0250,Arjun Singh,47,Male,IT,Software Engineer,New Delhi,2017-01-25,Full-Time,1103000,4,97.3,39,No,No,arjun.singh250@example.com
+EMP0251,Priya Sharma,56,Female,Marketing,Content Strategist,Hyderabad,2026-01-14,Full-Time,535000,3,94.9,51,No,No,priya.sharma251@example.com
+EMP0252,Priya Gupta,44,Female,Marketing,Content Strategist,Bengaluru,2025-10-15,Contract,487000,3,98.3,55,Yes,No,priya.gupta252@example.com
+EMP0253,Vivaan Rao,36,Male,Marketing,Marketing Executive,Lucknow,2024-12-20,Part-Time,498000,3,93.4,34,No,No,vivaan.rao253@example.com
+EMP0254,Kabir Joshi,46,Female,Human Resources,HR Business Partner,Hyderabad,2022-04-26,Contract,656000,1,93.5,10,Yes,No,kabir.joshi254@example.com
+EMP0255,Dev Mehta,33,Non-binary,Human Resources,Recruiter,Pune,2026-02-21,Part-Time,576000,3,one hundred,9,No,No,dev.mehta255@example.com
+EMP0256,Sana Iyer,25,Female,Sales,Sales Manager,Hyderabad,2019-12-09,Contract,,4,96.3,60,No,Yes,sana.iyer256@example.com
+EMP0257,Aarav Singh,45,Male,IT,Data Analyst,Mumbai,2021-06-23,Part-Time,944000,4,83.3,48,Yes,No,aarav.singh257@example.com
+EMP0258,Vivaan Gupta,31,Male,Human Resources,HR Business Partner,New Delhi,2025-01-24,Part-Time,548000,3,89.1,45,Yes,Yes,vivaan.gupta258@example.com
+EMP0259,Ananya Malhotra,37,Female,Finance,Finance Manager,Mumbai,2019-07-15,Contract,626000,5,96.9,19,No,No,ananya.malhotra259@example.com
+EMP0260,Ishita Khan,0,Female,Marketing,Content Strategist,Gurugram,2021-09-04,Part-Time,576000,3,100,59,No,No,ishita.khan260@example.com
+EMP0261,Tara Malhotra,55,Male,Human Resources,HR Executive,Bengaluru,2023-09-13,Part-Time,429000,3,84.8,44,Yes,No,tara.malhotra261@example.com
+EMP0262,Ishita Singh,21,Female,IT,IT Support Specialist,Pune,2022-08-07,Contract,1126000,5,95.3,37,No,No,ishita.singh262@example.com
+EMP0263,Aditya Khan,42,Female,,Digital Marketing Analyst,Hyderabad,2021-06-16,Part-Time,519000,3,83.2,51,Yes,Yes,aditya.khan263@example.com
+EMP0264,Tara Patel,40,Male,Marketing,Digital Marketing Analyst,New Delhi,2024-11-01,Full-Time,732000,3,99.7,16,Yes,No,tara.patel264@example.com
+EMP0265,Dev Mehta,40,Male,IT,IT Support Specialist,Hyderabad,2022-02-28,Full-Time,797000,4,90.4,,Yes,No,dev.mehta265@example.com
+EMP0266,Rohan Malhotra,29,Female,IT,Software Engineer,Lucknow,2024-08-03,Part-Time,556000,3,100,20,Yes,Yes,rohan.malhotra266@example.com
+EMP0267,Karan Malhotra,49,Female,Human Resources,HR Executive,Chennai,2024-03-15,Part-Time,505000,4,99.9,47,Yes,No,karan.malhotra267@example.com
+EMP0268,Sana Bose,46,Male,IT,Data Analyst,Hyderabad,2025-07-17,Part-Time,413000,3,93.6,19,Yes,No,sana.bose268@example.com
+EMP0269,Neha Mishra,47,Male,Marketing,Marketing Executive,Lucknow,2018-05-18,Part-Time,743000,2,83.9,4,No,No,neha.mishra269@example.com
+EMP0270,Rahul Rao,21,Male,Marketing,Marketing Executive,Bengaluru,2020-12-01,Contract,569000,2,99.2,45,Yes,No,rahul.rao270@example.com
+ emp0271 , VIVAAN VERMA ,21,FEMALE, sales,Sales Executive,Bengaluru,2020-05-27,Part time,545000,4,86.8,41, yes ,YES, VIVAAN.VERMA271@EXAMPLE.COM 
+EMP0272,Diya Joshi,34,Male,Sales,Account Manager,Bengaluru,2026-09-29,Part-Time,654000,3,87.9,48,No,Yes,diya.joshi272@example.com
+EMP0273,Aisha Iyer,37,Female,Human Resources,Recruiter,Hyderabad,2017-05-30,Part-Time,574000,5,96.0,23,No,No,aisha.iyer273@example.com
+EMP0274,Nisha Kapoor,24,Male,Operations,Operations Analyst,Lucknow,2023-09-22,Contract,812000,4,97.3,57,Yes,No,nisha.kapoor274@example.com
+EMP0275,Aarav Mishra,34,Female,Finance,Financial Analyst,Pune,2017-04-26,Contract,845000,3,95.2,60,No,Yes,aarav.mishra275@example.com
+EMP0276,Dev Malhotra,56,Female,Operations,Operations Manager,Chennai,2017-04-02,Full-Time,781000,,92.0,11,No,No,dev.malhotra276@example.com
+EMP0277,Aisha Mehta,35,Male,Operations,Process Associate,New Delhi,2017-08-24,Full-Time,556000,3,96.5,8,Yes,No,aisha.mehta277@example.com
+EMP0278,Aarav Gupta,,Female,Marketing,Marketing Executive,Pune,2025-06-27,Part-Time,859000,3,89.5,46,No,No,aarav.gupta278@example.com
+EMP0279,Aditya Kapoor,39,Female,Human Resources,HR Executive,Bengaluru,2017-05-05,Contract,457000,4,93.8,51,Yes,No,aditya.kapoor279@example.com
+EMP0280,Aarav Khan,55,Male,IT,Data Analyst,Hyderabad,2022-05-06,Contract,884000,4,97.5,44,No,Yes,aarav.khan280@example.com
+EMP0281,Dev Gupta,32,Male,Sales,Sales Manager,Mumbai,2018-11-12,Part-Time,445000,5,98.6,39,Yes,No,dev.gupta281@example.com
+EMP0282,Neha Verma,43,Male,Operations,,Hyderabad,2021-03-19,Part-Time,586000,2,80.3,30,Yes,Yes,neha.verma282@example.com
+EMP0283,Sana Gupta,43,Male,Sales,Sales Executive,Bengaluru,2026-09-10,Full-Time,773000,5,95.6,44,Yes,Yes,sana.gupta283@example.com
+EMP0284,Karan Bose,54,Female,Finance,Accountant,Mumbai,2022-09-13,Part-Time,766000,4,93.0,57,No,No,karan.bose284@example.com
+EMP0285,Rohan Gupta,48,Male,Finance,Finance Manager,Mumbai,2023-05-05,Part-Time,1061000,3,93.2,13,No,Yes,rohan.gupta285@example.com
+EMP0286,Dev Bose,50,Male,,Recruiter,Chennai,2017-04-30,Contract,445000,3,94.7,60,Yes,No,dev.bose286@example.com
+EMP0287,Aarav Verma,27,Male,Human Resources,HR Business Partner,Gurugram,2017-09-02,Contract,546000,4,99.6,41,No,No,aarav.verma287@example.com
+EMP0288,Ananya Gupta,51,Female,Operations,Operations Manager,Mumbai,2017-07-13,Contract,653000,3,92.2,12,Yes,Yes,ananya.gupta288@example.com
+ emp0289 , SANA KAPOOR ,57, m , sales,Account Manager,Mumbai,2023-01-30,contract ,611000,3,89.9,17,NO ,YES, SANA.KAPOOR289@EXAMPLE.COM 
+EMP0290,Rohan Khan,56,Male,Sales,Sales Executive,Gurugram,2026-05-09,Part-Time,685000,4,97.5,52,No,No,rohan.khan290@example.com
+EMP0291,Sana Verma,40,Male,Marketing,Marketing Executive,Lucknow,2021-04-23,Full-Time,639000,3,87.6,30,No,No,sana.verma291@example.com
+EMP0292,Reyansh Singh,22,Male,Sales,Account Manager,Pune,2024-03-11,Contract,597000,4,,32,Yes,No,reyansh.singh292@example.com
+EMP0293,Aditya Kapoor,50,Female,Finance,Accountant,Hyderabad,2024-10-09,Contract,698000,3,90.2,40,No,No,aditya.kapoor293@example.com
+EMP0294,Aarav Mehta,34,Male,IT,Software Engineer,New Delhi,2024-04-17,Full-Time,784000,5,88.3,30,Yes,No,aarav.mehta294@example.com
+EMP0295,Kabir Sharma,,Male,IT,IT Support Specialist,Pune,2017-08-16,Full-Time,771000,4,89.7,5,No,No,kabir.sharma295@example.com
+EMP0296,Kabir Gupta,34,Non-binary,Human Resources,Recruiter,Chennai,2021-07-14,Full-Time,529000,3,97.1,33,Yes,No,kabir.gupta296@example.com
+EMP0297,Aditya Joshi,36,Female,Operations,Operations Analyst,Lucknow,2022-02-14,Part-Time,576000,4,93.1,25,Yes,No,aditya.joshi297@example.com
+EMP0298,Aisha Verma,55,Male,IT,Data Analyst,Hyderabad,2025-09-21,Contract,920000,4,94.6,25,Yes,No,aisha.verma298@example.com
+EMP0299,Kabir Joshi,41,Male,Human Resources,HR Business Partner,Pune,2024-05-31,Full-Time,,3,96.3,50,Yes,No,kabir.joshi299@example.com
+EMP0300,Ishita Khan,37,Female,IT,IT Support Specialist,Mumbai,2017-10-16,Part-Time,593000,5,94.4,17,Yes,No,ishita.khan300@example.com
+EMP0009,Karan Bose,57,Female,Human Resources,HR Executive,Pune,2021-12-05,Full-Time,509000,2,96.6,7,Yes,No,karan.bose009@example.com
+EMP0057,Priya Das,57,Female,Marketing,Marketing Executive,Pune,2026-03-04,Full-Time,678000,2,80.1,4,No,Yes,priya.das057@example.com
+EMP0103,Tara Rao,40,Male,Operations,Operations Analyst,Bengaluru,2017-04-13,Contract,733000,4,94.1,38,Yes,No,tara.rao103@example.com
+EMP0166,Tara Gupta,32,Female,Marketing,Content Strategist,Bengaluru,2018-06-08,Part-Time,794000,2,92.1,7,Yes,No,tara.gupta166@example.com
+EMP0214,Rahul Malhotra,53,Male,Marketing,Content Strategist,Pune,2023-08-17,Full-Time,694000,3,97.1,32,No,No,rahul.malhotra214@example.com
+EMP0258,Vivaan Gupta,31,Male,Human Resources,HR Business Partner,New Delhi,2025-01-24,Part-Time,548000,3,89.1,45,Yes,Yes,vivaan.gupta258@example.com
+EMP0287,Aarav Verma,27,Male,Human Resources,HR Business Partner,Gurugram,2017-09-02,Contract,546000,4,99.6,41,No,No,aarav.verma287@example.com
+EMP0035,Kabir Gupta,23,Male,Finance,Accountant,New Delhi,2026-09-06,Part-Time,999999,3,92.4,30,Yes,No,duplicate_emp0035@example.com
+EMP0121,Sana Mehta,24,Male,Marketing,Content Strategist,Pune,2018-12-20,Part-Time,999999,4,93.3,5,No,No,duplicate_emp0121@example.com
+EMP0189,Sana Joshi,31,Male,IT,Software Engineer,Pune,2020-07-07,Contract,999999,2,94.2,54,No,No,duplicate_emp0189@example.com
+EMP0274,Nisha Kapoor,24,Male,Operations,Operations Analyst,Lucknow,2023-09-22,Contract,999999,4,97.3,57,Yes,No,duplicate_emp0274@example.com

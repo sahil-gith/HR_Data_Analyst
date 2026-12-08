@@ -1,0 +1,16 @@
+Metric,Value,Status,Notes
+Employee count,296,PASS,Rows in cleaned dataset
+Unique employee IDs,296,PASS,Must equal employee count
+Missing employee IDs,0,PASS,Must be zero
+Missing full names,0,PASS,Must be zero
+Missing/invalid hire dates,0,PASS,Must be zero; ISO format
+Age range violations,0,PASS,Expected range: 18-65
+Non-positive salaries,0,PASS,Must be greater than zero
+Performance rating violations,0,PASS,Expected range: 1-5
+Attendance range violations,0,PASS,Expected range: 0-100
+Training hour violations,0,PASS,Expected range: 0-200
+Invalid gender categories,0,PASS,"Allowed values: Male, Female, Non-binary, Unknown"
+Invalid department categories,0,PASS,Standardized department list plus Unknown
+Invalid employment categories,0,PASS,"Allowed values: Full-Time, Part-Time, Contract, Unknown"
+Invalid promotion/attrition labels,0,PASS,"Allowed values: Yes, No, Unknown"
+Invalid email values,0,PASS,Must match simple name@domain pattern

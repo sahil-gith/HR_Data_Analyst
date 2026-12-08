@@ -1,0 +1,9 @@
+Step,Rows_Before,Rows_After,Rows_Affected,Details
+Trim whitespace and normalize employee IDs,311,311,0,Removed leading/trailing and repeated whitespace; converted IDs to uppercase without spaces.
+Remove exact duplicate records,311,304,7,Kept the first occurrence of each fully identical record after basic normalization.
+Resolve duplicate employee IDs,304,300,4,Retained one row per employee ID; selected the row with the most populated fields (first row on ties).
+Standardize categorical and text fields,300,300,0,Mapped case/abbreviation variants to standard labels; missing categories use Unknown or Unspecified.
+Validate critical identifiers and hire dates,300,296,4,"Removed records missing employee ID, full name, or a parseable hire date; standardized dates to YYYY-MM-DD."
+Parse numeric fields and flag invalid ranges,296,296,0,Converted numeric text; invalid age/salary/rating/attendance/training values were set to missing before imputation.
+Impute missing numeric values,296,296,0,"Age/performance/training: overall median; salary/attendance: department median, with overall median fallback."
+Validate and standardize email values,296,296,0,Lowercased email addresses; missing or invalid emails replaced by deterministic example.com placeholders.
