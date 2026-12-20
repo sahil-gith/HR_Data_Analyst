@@ -1,0 +1,297 @@
+Age,Gender,Department,Job_Role,Location,Hire_Date,Employment_Type,Annual_Salary_INR,Performance_Rating,Attendance_Percentage,Training_Hours,Promotion_Last_5_Years,Attrition_Status,Tenure_Years,Attrition_Flag
+23,Female,Marketing,Content Strategist,Lucknow,2024-07-28,Part-Time,565000,3,94.9,38,No,No,2.3819301848049284,0
+34,Male,Human Resources,Hr Business Partner,Bengaluru,2025-01-12,Contract,412000,2,100.0,49,No,No,1.9219712525667352,0
+42,Male,Finance,Accountant,Chennai,2018-09-20,Part-Time,719000,3,91.1,26,No,No,8.235455167693361,0
+30,Male,IT,It Support Specialist,Bengaluru,2025-05-07,Part-Time,912000,1,91.2,20,No,No,1.6071184120465434,0
+40,Female,IT,It Support Specialist,Gurugram,2019-07-05,Contract,1016000,3,98.2,26,No,No,7.446954140999315,0
+39,Female,Sales,Sales Executive,Mumbai,2022-11-07,Full-Time,768000,4,88.0,43,Yes,Yes,4.1040383299110195,1
+24,Male,Human Resources,Recruiter,Bengaluru,2017-04-05,Part-Time,540000,3,89.5,58,Yes,Yes,9.69472963723477,1
+46,Female,Finance,Finance Manager,Bengaluru,2022-03-17,Part-Time,862000,3,100.0,38,Yes,No,4.747433264887063,0
+57,Female,Human Resources,Hr Executive,Pune,2021-12-05,Full-Time,509000,2,96.6,7,Yes,No,5.026694045174538,0
+43,Female,Human Resources,Hr Business Partner,Pune,2018-02-22,Contract,531000,4,100.0,38,Yes,No,8.810403832991103,0
+44,Female,Operations,Operations Analyst,Gurugram,2021-10-11,Contract,619000,4,97.1,31,Yes,Yes,5.177275838466803,1
+31,Unknown,Finance,Financial Analyst,Lucknow,2017-01-24,Contract,870000,3,88.5,53,No,No,9.88911704312115,0
+31,Female,Sales,Sales Executive,Bengaluru,2018-11-14,Full-Time,702000,4,94.2,9,Yes,No,8.084873374401095,0
+23,Female,IT,Software Engineer,Chennai,2024-10-06,Part-Time,878000,3,90.6,46,Yes,No,2.190280629705681,0
+56,Non-binary,Operations,Operations Manager,Pune,2017-02-15,Contract,439000,4,92.1,58,Yes,No,9.828884325804244,0
+40,Female,IT,It Support Specialist,Hyderabad,2020-07-01,Full-Time,995000,3,97.0,17,No,No,6.455852156057495,0
+59,Male,Operations,Operations Manager,New Delhi,2017-05-31,Full-Time,609000,4,91.6,2,No,No,9.541409993155373,0
+28,Female,Unknown,Financial Analyst,Gurugram,2018-10-14,Part-Time,607000,2,93.5,47,Yes,No,8.16974674880219,0
+26,Male,Marketing,Digital Marketing Analyst,Hyderabad,2025-05-13,Contract,494000,3,95.7,44,Yes,Yes,1.5906913073237507,1
+27,Male,Sales,Sales Executive,New Delhi,2025-02-11,Part-Time,527000,5,89.8,35,No,No,1.839835728952772,0
+25,Female,IT,Data Analyst,Bengaluru,2023-12-21,Contract,975000,5,90.6,42,No,No,2.9842573579739904,0
+25,Female,Operations,Operations Analyst,Gurugram,2017-10-23,Contract,347000,3,97.3,36,No,No,9.144421629021219,0
+33,Male,Marketing,Marketing Executive,Hyderabad,2026-06-10,Full-Time,629000,5,90.9,25,No,No,0.5147159479808351,0
+51,Male,Finance,Financial Analyst,Mumbai,2026-04-01,Full-Time,701000,2,93.4,24,Yes,Yes,0.7063655030800822,1
+42,Male,Human Resources,Hr Business Partner,Bengaluru,2017-09-08,Contract,524000,4,88.2,6,No,No,9.267624914442163,0
+50,Female,Marketing,Digital Marketing Analyst,Chennai,2022-11-04,Contract,588000,4,99.9,17,No,No,4.112251882272417,0
+38,Female,Finance,Accountant,New Delhi,2017-04-11,Contract,862000,3,97.6,27,No,Yes,9.678302532511978,1
+40,Male,Human Resources,Hr Business Partner,Mumbai,2024-03-06,Contract,599000,3,89.5,56,No,No,2.7761806981519506,0
+40,Male,Operations,Operations Manager,Chennai,2020-08-17,Contract,547000,3,92.2,51,Yes,No,6.327173169062286,0
+47,Male,Sales,Account Manager,Lucknow,2026-11-27,Contract,647000,5,87.4,3,No,No,0.049281314168377825,0
+36,Female,Marketing,Digital Marketing Analyst,Mumbai,2018-08-01,Full-Time,456000,5,100.0,6,Yes,Yes,8.372347707049967,1
+59,Female,IT,Unspecified,Mumbai,2025-08-03,Contract,1222000,5,94.8,18,No,No,1.3661875427789185,0
+36,Male,Operations,Process Associate,Gurugram,2022-01-02,Contract,486000,3,94.6,45,Yes,No,4.950034223134839,0
+23,Male,Finance,Accountant,New Delhi,2026-09-06,Part-Time,565000,3,92.4,30,Yes,No,0.2737850787132101,0
+38,Male,Operations,Process Associate,Chennai,2017-04-11,Part-Time,554000,3,96.2,29,Yes,No,9.678302532511978,0
+24,Female,IT,Data Analyst,New Delhi,2025-09-15,Full-Time,1088000,4,91.5,42,Yes,No,1.2484599589322383,0
+23,Female,Human Resources,Hr Business Partner,Bengaluru,2026-06-04,Contract,511000,3,94.0,7,No,No,0.5311430527036276,0
+52,Male,IT,Software Engineer,New Delhi,2019-05-17,Full-Time,648000,5,90.4,22,Yes,No,7.581108829568788,0
+40,Male,Operations,Process Associate,Bengaluru,2026-07-10,Full-Time,662000,5,92.9,53,No,No,0.432580424366872,0
+38,Male,Finance,Accountant,Chennai,2019-08-13,Full-Time,643000,3,83.7,50,Yes,No,7.340177960301164,0
+26,Male,Marketing,Content Strategist,Pune,2018-12-31,Contract,663000,2,92.0,37,No,No,7.956194387405886,0
+41,Male,IT,Data Analyst,New Delhi,2026-08-21,Part-Time,862000,3,93.7,52,No,No,0.31759069130732376,0
+59,Unknown,Human Resources,Hr Business Partner,Lucknow,2026-10-09,Contract,491000,2,85.3,2,Yes,No,0.1834360027378508,0
+57,Male,Marketing,Marketing Executive,Mumbai,2020-03-05,Full-Time,696000,2,96.7,20,Yes,No,6.778918548939083,0
+49,Female,Human Resources,Hr Business Partner,Lucknow,2023-08-26,Contract,573000,3,96.1,27,Yes,No,3.3045859000684463,0
+44,Male,Marketing,Content Strategist,Mumbai,2026-04-21,Full-Time,781000,3,91.9,37,Yes,Yes,0.6516084873374401,1
+51,Female,Finance,Finance Manager,Hyderabad,2019-09-08,Contract,785000,3,90.7,38,Yes,No,7.268993839835729,0
+47,Male,IT,Software Engineer,Gurugram,2018-08-29,Contract,1336000,4,89.3,27,Yes,No,8.295687885010267,0
+24,Female,IT,Data Analyst,Chennai,2022-05-05,Part-Time,1039000,3,91.7,1,Yes,No,4.61327857631759,0
+55,Female,Human Resources,Hr Business Partner,Hyderabad,2018-04-17,Full-Time,552000,4,88.1,33,No,No,8.66255989048597,0
+48,Female,Sales,Sales Manager,Lucknow,2021-06-12,Part-Time,511000,4,85.6,17,No,No,5.508555783709788,0
+50,Male,Human Resources,Recruiter,New Delhi,2024-10-04,Part-Time,707000,3,100.0,58,Yes,Yes,2.195756331279945,1
+40,Female,IT,Data Analyst,Mumbai,2023-01-25,Part-Time,1095000,3,100.0,35,Yes,No,3.887748117727584,0
+57,Female,Sales,Sales Executive,Pune,2022-11-15,Part-Time,487000,4,100.0,52,No,No,4.082135523613963,0
+36,Male,IT,Software Engineer,Bengaluru,2021-03-04,Part-Time,1116000,4,97.1,15,No,Yes,5.782340862422998,1
+57,Female,Marketing,Marketing Executive,Pune,2026-03-04,Full-Time,678000,2,80.1,4,No,Yes,0.783025325119781,1
+22,Male,Sales,Account Manager,Pune,2018-09-19,Contract,639000,3,95.7,33,No,No,8.238193018480493,0
+37,Female,Unknown,Content Strategist,Gurugram,2025-12-26,Part-Time,418000,2,94.4,26,No,Yes,0.9691991786447639,1
+39,Female,Sales,Account Manager,Pune,2021-10-21,Contract,618000,3,100.0,10,No,No,5.149897330595483,0
+51,Female,Finance,Accountant,Chennai,2021-05-30,Full-Time,473000,3,93.5,16,No,No,5.544147843942505,0
+26,Female,Finance,Finance Manager,Pune,2023-12-21,Contract,473000,3,93.2,51,No,No,2.9842573579739904,0
+40,Male,Operations,Process Associate,Mumbai,2020-07-18,Contract,637000,2,89.8,23,Yes,Yes,6.409308692676249,1
+36,Female,Marketing,Marketing Executive,Mumbai,2021-06-14,Contract,595000,4,85.2,11,Yes,No,5.503080082135524,0
+58,Male,Marketing,Marketing Executive,Bengaluru,2023-11-15,Full-Time,832000,3,93.7,11,Yes,No,3.082819986310746,0
+55,Male,Sales,Sales Manager,Mumbai,2025-07-20,Contract,581000,3,95.6,42,Yes,No,1.404517453798768,0
+39,Male,Sales,Sales Executive,New Delhi,2022-09-26,Part-Time,656000,3,92.1,47,No,No,4.219028062970568,0
+48,Female,Marketing,Digital Marketing Analyst,Hyderabad,2023-03-13,Part-Time,500000,4,90.6,1,No,No,3.759069130732375,0
+46,Female,Operations,Operations Manager,Bengaluru,2017-08-03,Full-Time,684000,3,96.0,53,Yes,No,9.366187542778919,0
+25,Female,Sales,Sales Manager,Lucknow,2023-03-11,Part-Time,544000,3,97.8,47,No,No,3.7645448323066395,0
+26,Female,Finance,Financial Analyst,Mumbai,2017-06-13,Full-Time,794000,3,93.5,55,Yes,No,9.505817932922655,0
+36,Male,Marketing,Marketing Executive,Hyderabad,2021-03-18,Part-Time,441000,3,96.7,58,No,No,5.7440109514031485,0
+23,Female,Human Resources,Recruiter,Hyderabad,2020-02-03,Part-Time,485000,4,94.0,52,Yes,No,6.863791923340178,0
+42,Male,Sales,Unspecified,Bengaluru,2017-02-19,Full-Time,986000,4,87.4,60,No,No,9.817932922655714,0
+27,Male,Human Resources,Hr Executive,Chennai,2025-01-09,Part-Time,502000,4,100.0,29,Yes,No,1.9301848049281314,0
+42,Male,Finance,Financial Analyst,Mumbai,2020-06-17,Part-Time,524000,4,89.9,31,No,No,6.494182067077344,0
+40,Male,Human Resources,Hr Business Partner,Bengaluru,2022-06-30,Contract,599000,2,100.0,24,No,No,4.459958932238193,0
+22,Female,Marketing,Digital Marketing Analyst,Lucknow,2024-05-30,Part-Time,459000,4,90.7,54,Yes,Yes,2.543463381245722,1
+59,Male,IT,Data Analyst,Chennai,2026-03-04,Contract,805000,3,94.0,56,No,No,0.783025325119781,0
+48,Female,Marketing,Digital Marketing Analyst,Chennai,2026-05-24,Full-Time,970000,3,85.4,28,Yes,No,0.5612594113620808,0
+22,Female,Operations,Operations Manager,Chennai,2019-12-21,Full-Time,528000,3,98.2,45,Yes,No,6.98425735797399,0
+29,Female,Finance,Finance Manager,Bengaluru,2025-04-28,Contract,892000,3,89.7,42,Yes,No,1.6317590691307324,0
+22,Male,IT,It Support Specialist,Gurugram,2018-05-16,Full-Time,993000,4,90.5,51,Yes,No,8.583162217659138,0
+51,Male,Sales,Account Manager,Hyderabad,2018-10-23,Full-Time,647000,2,90.2,37,No,No,8.145106091718,0
+45,Male,Sales,Account Manager,New Delhi,2017-06-04,Full-Time,744000,4,97.4,9,Yes,No,9.530458590006845,0
+40,Female,Human Resources,Recruiter,Mumbai,2021-05-07,Full-Time,527000,3,90.0,60,Yes,No,5.607118412046543,0
+43,Male,Finance,Finance Manager,New Delhi,2025-11-30,Part-Time,822000,3,93.5,33,Yes,No,1.0403832991101984,0
+38,Female,Operations,Process Associate,Chennai,2024-05-21,Part-Time,552000,3,95.1,0,Yes,No,2.568104038329911,0
+36,Female,Finance,Accountant,Chennai,2021-01-20,Part-Time,604000,3,96.2,27,Yes,No,5.900068446269678,0
+53,Male,Finance,Accountant,Hyderabad,2023-04-12,Full-Time,737000,5,82.0,41,No,No,3.676933607118412,0
+32,Unknown,Marketing,Digital Marketing Analyst,Lucknow,2025-09-03,Contract,494000,5,92.9,18,No,No,1.2813141683778233,0
+38,Male,Marketing,Content Strategist,Bengaluru,2018-05-08,Full-Time,663000,4,95.2,37,Yes,No,8.605065023956195,0
+56,Male,Marketing,Digital Marketing Analyst,Bengaluru,2023-10-13,Part-Time,469000,3,92.8,35,Yes,No,3.1731690622861053,0
+58,Female,Sales,Sales Executive,Hyderabad,2025-09-29,Contract,763000,2,91.7,58,Yes,No,1.2101300479123889,0
+56,Male,Operations,Operations Analyst,Mumbai,2018-12-08,Full-Time,470000,3,87.2,15,Yes,No,8.019164955509925,0
+35,Male,Operations,Operations Manager,Bengaluru,2022-05-28,Contract,598000,3,98.3,14,No,No,4.550308008213553,0
+53,Male,Finance,Financial Analyst,Mumbai,2020-05-09,Full-Time,752000,3,98.3,35,No,Yes,6.6009582477754964,1
+49,Male,Marketing,Digital Marketing Analyst,Chennai,2026-07-02,Part-Time,416000,3,99.0,58,No,No,0.4544832306639288,0
+29,Male,Sales,Account Manager,Chennai,2018-12-27,Full-Time,722000,3,98.7,45,Yes,No,7.967145790554415,0
+40,Male,Marketing,Content Strategist,Pune,2023-03-03,Full-Time,640000,4,90.4,16,Yes,No,3.786447638603696,0
+43,Female,Finance,Financial Analyst,Pune,2025-05-08,Part-Time,399000,2,95.5,15,Yes,No,1.6043805612594113,0
+40,Male,Operations,Operations Analyst,Bengaluru,2017-04-13,Contract,733000,4,94.1,38,Yes,No,9.672826830937714,0
+50,Male,Operations,Operations Analyst,Chennai,2018-11-14,Full-Time,555000,2,92.6,29,No,No,8.084873374401095,0
+50,Female,Unknown,Sales Manager,Chennai,2023-11-09,Part-Time,806000,5,86.9,49,No,No,3.0992470910335386,0
+50,Female,IT,Data Analyst,Bengaluru,2024-07-19,Part-Time,984000,1,88.7,23,No,No,2.406570841889117,0
+30,Male,Human Resources,Recruiter,Hyderabad,2020-05-04,Full-Time,639000,4,89.7,34,Yes,No,6.614647501711157,0
+50,Male,Human Resources,Hr Business Partner,New Delhi,2017-03-13,Full-Time,691000,4,86.4,30,No,No,9.757700205338809,0
+40,Male,Finance,Financial Analyst,Bengaluru,2020-05-31,Full-Time,403000,4,91.0,50,Yes,No,6.54072553045859,0
+56,Female,Finance,Finance Manager,New Delhi,2026-05-11,Full-Time,624000,4,88.5,53,No,No,0.5968514715947981,0
+24,Female,Operations,Operations Manager,Gurugram,2019-09-14,Part-Time,593000,4,96.5,35,Yes,No,7.252566735112937,0
+40,Non-binary,IT,It Support Specialist,Hyderabad,2026-11-02,Contract,396000,5,97.6,4,Yes,No,0.11772758384668036,0
+46,Male,Marketing,Marketing Executive,Mumbai,2023-05-01,Full-Time,408000,4,98.5,14,Yes,Yes,3.6249144421629023,1
+22,Female,IT,It Support Specialist,Pune,2026-07-16,Part-Time,1036000,2,93.8,15,Yes,No,0.4161533196440794,0
+42,Male,Finance,Finance Manager,New Delhi,2019-08-07,Contract,945000,4,99.1,33,Yes,No,7.356605065023956,0
+38,Female,Marketing,Digital Marketing Analyst,Chennai,2018-04-27,Contract,510000,5,92.8,56,Yes,No,8.635181382614647,0
+50,Female,Finance,Finance Manager,Pune,2018-03-26,Contract,763000,5,89.3,5,Yes,No,8.722792607802875,0
+48,Female,IT,Software Engineer,Gurugram,2021-03-18,Part-Time,659000,4,95.6,28,Yes,No,5.7440109514031485,0
+44,Female,Operations,Process Associate,Mumbai,2021-08-03,Full-Time,586000,5,97.1,0,Yes,No,5.366187542778919,0
+25,Male,Sales,Sales Manager,Mumbai,2018-01-11,Contract,396000,2,95.8,11,No,Yes,8.92539356605065,1
+24,Male,Marketing,Content Strategist,Pune,2018-12-20,Part-Time,734000,4,93.3,5,No,No,7.98631074606434,0
+36,Male,Operations,Process Associate,Pune,2026-08-09,Contract,613000,3,91.0,31,No,No,0.35044490075290896,0
+39,Female,Sales,Sales Manager,Hyderabad,2023-05-01,Contract,684000,3,90.9,60,Yes,No,3.6249144421629023,0
+35,Female,Sales,Sales Executive,Chennai,2018-07-05,Full-Time,647000,4,90.7,3,No,No,8.446269678302533,0
+21,Female,Operations,Operations Analyst,New Delhi,2017-01-24,Full-Time,718000,3,89.0,1,Yes,No,9.88911704312115,0
+33,Female,Marketing,Marketing Executive,New Delhi,2019-05-12,Full-Time,612500,3,94.0,31,No,No,7.594798083504449,0
+38,Male,Finance,Finance Manager,Bengaluru,2019-10-17,Full-Time,632000,4,92.5,14,Yes,Yes,7.162217659137577,1
+36,Male,Human Resources,Hr Executive,Bengaluru,2024-04-28,Part-Time,739000,3,91.4,42,Yes,No,2.631074606433949,0
+45,Female,Operations,Operations Manager,Chennai,2018-04-16,Full-Time,663000,3,83.0,32,Yes,No,8.6652977412731,0
+39,Male,Finance,Financial Analyst,Gurugram,2026-07-30,Contract,826000,4,88.9,39,Yes,No,0.37782340862423,0
+55,Male,Human Resources,Recruiter,Chennai,2022-02-18,Full-Time,571000,2,97.1,33,Yes,Yes,4.82135523613963,1
+40,Female,Sales,Sales Manager,Bengaluru,2018-03-14,Part-Time,719000,3,92.1,14,No,No,8.75564681724846,0
+49,Male,Human Resources,Hr Business Partner,Mumbai,2021-06-24,Contract,407000,4,97.4,9,Yes,No,5.475701574264202,0
+59,Male,Marketing,Content Strategist,Hyderabad,2017-07-23,Part-Time,759000,3,91.4,33,No,Yes,9.396303901437372,1
+30,Female,Human Resources,Recruiter,Bengaluru,2022-09-07,Part-Time,624000,4,91.4,58,No,Yes,4.271047227926078,1
+54,Female,Human Resources,Hr Executive,Gurugram,2020-12-18,Part-Time,468000,4,83.1,17,No,No,5.990417522245037,0
+55,Male,Human Resources,Hr Executive,Pune,2023-03-31,Full-Time,567000,5,96.5,12,No,No,3.7097878165639973,0
+51,Male,Finance,Finance Manager,New Delhi,2022-11-06,Full-Time,463000,3,94.8,50,Yes,No,4.1067761806981515,0
+59,Male,Marketing,Unspecified,New Delhi,2024-11-15,Contract,440000,3,83.8,24,No,No,2.080766598220397,0
+37,Female,Human Resources,Hr Executive,Hyderabad,2017-12-03,Part-Time,436000,3,91.6,9,No,No,9.032169746748803,0
+27,Male,Operations,Process Associate,Bengaluru,2019-08-12,Part-Time,633000,3,93.8,30,No,No,7.342915811088296,0
+42,Male,Sales,Sales Manager,Hyderabad,2024-07-30,Full-Time,782000,2,99.6,50,Yes,No,2.3764544832306638,0
+21,Male,Human Resources,Hr Executive,Mumbai,2024-12-22,Full-Time,443000,3,85.3,9,No,No,1.9794661190965093,0
+40,Female,Human Resources,Recruiter,Hyderabad,2018-08-26,Part-Time,492000,3,94.8,37,Yes,No,8.303901437371664,0
+22,Female,Sales,Account Manager,Gurugram,2025-10-02,Part-Time,683000,3,92.4,30,Yes,No,1.2019164955509924,0
+23,Male,IT,It Support Specialist,Hyderabad,2023-06-09,Full-Time,1539000,3,97.2,14,No,No,3.5181382614647503,0
+36,Male,Marketing,Digital Marketing Analyst,Gurugram,2017-05-12,Contract,456000,5,97.8,24,Yes,No,9.593429158110883,0
+36,Non-binary,Operations,Process Associate,Mumbai,2024-08-25,Contract,539000,3,88.2,21,No,No,2.305270362765229,0
+43,Male,Sales,Account Manager,Chennai,2026-10-03,Contract,619000,3,91.3,24,No,No,0.1998631074606434,0
+48,Male,Sales,Sales Manager,Mumbai,2021-10-07,Full-Time,464000,3,90.2,57,No,No,5.188227241615332,0
+36,Female,Human Resources,Hr Executive,New Delhi,2023-08-28,Full-Time,610000,3,96.4,2,Yes,Yes,3.299110198494182,1
+43,Male,Sales,Sales Executive,Mumbai,2020-06-20,Contract,688000,3,93.3,9,Yes,No,6.485968514715948,0
+26,Female,Human Resources,Hr Executive,Pune,2021-10-27,Contract,529000,3,86.5,22,No,No,5.13347022587269,0
+54,Non-binary,Marketing,Digital Marketing Analyst,Bengaluru,2019-03-18,Contract,738000,3,90.8,52,Yes,No,7.745379876796714,0
+52,Male,Finance,Finance Manager,Gurugram,2023-06-13,Part-Time,653000,1,93.3,49,Yes,No,3.5071868583162216,0
+34,Female,Operations,Process Associate,Lucknow,2020-07-29,Full-Time,839000,3,91.1,52,No,No,6.379192334017796,0
+35,Male,Finance,Financial Analyst,Hyderabad,2017-03-09,Part-Time,725000,4,99.1,0,No,Yes,9.768651608487337,1
+57,Female,Sales,Sales Executive,Pune,2025-07-01,Full-Time,781000,3,93.2,54,Yes,No,1.4565366187542779,0
+43,Female,Sales,Sales Executive,Hyderabad,2022-07-25,Full-Time,628000,4,83.5,55,Yes,No,4.39151266255989,0
+31,Female,Operations,Operations Manager,Lucknow,2021-10-24,Contract,550000,4,100.0,11,No,No,5.1416837782340865,0
+38,Male,Human Resources,Recruiter,Chennai,2026-08-30,Part-Time,438000,4,92.6,48,No,Yes,0.2929500342231348,1
+36,Unknown,IT,Data Analyst,Hyderabad,2023-01-04,Part-Time,710000,3,92.8,19,No,No,3.9452429842573578,0
+46,Male,Human Resources,Hr Business Partner,New Delhi,2023-09-03,Contract,451000,3,97.4,51,Yes,Yes,3.2826830937713893,1
+29,Female,Sales,Account Manager,New Delhi,2022-06-10,Contract,609000,3,88.5,17,Yes,No,4.514715947980835,0
+32,Female,Marketing,Content Strategist,Bengaluru,2018-06-08,Part-Time,794000,2,92.1,7,Yes,No,8.5201916495551,0
+49,Female,Human Resources,Hr Executive,Bengaluru,2026-07-20,Contract,355000,4,100.0,4,No,No,0.405201916495551,0
+30,Male,Sales,Sales Manager,Mumbai,2020-07-15,Full-Time,902000,4,100.0,54,No,No,6.417522245037645,0
+44,Male,Sales,Sales Executive,Gurugram,2021-01-26,Full-Time,512000,3,95.0,56,Yes,Yes,5.883641341546886,1
+21,Female,Sales,Sales Manager,Gurugram,2025-03-03,Full-Time,621000,3,93.9,6,Yes,No,1.78507871321013,0
+49,Male,IT,Data Analyst,Lucknow,2017-03-30,Full-Time,966000,3,93.5,45,No,No,9.711156741957563,0
+46,Female,Human Resources,Hr Executive,Chennai,2019-04-09,Part-Time,429000,3,94.4,43,Yes,No,7.685147159479809,0
+51,Male,Sales,Sales Executive,Mumbai,2024-06-22,Contract,809000,5,91.5,47,Yes,No,2.4804928131416837,0
+37,Female,Human Resources,Hr Business Partner,Chennai,2023-03-27,Contract,499000,4,89.5,22,Yes,No,3.7207392197125255,0
+31,Male,Finance,Financial Analyst,Hyderabad,2024-11-10,Contract,610000,1,83.0,29,Yes,No,2.0944558521560577,0
+49,Male,Finance,Finance Manager,Mumbai,2021-02-10,Full-Time,817000,1,86.0,32,Yes,No,5.842573579739904,0
+32,Male,Human Resources,Hr Business Partner,Chennai,2025-09-15,Full-Time,446000,4,91.7,38,Yes,No,1.2484599589322383,0
+51,Female,Operations,Operations Analyst,Lucknow,2018-12-09,Full-Time,484000,5,93.4,26,Yes,No,8.016427104722792,0
+48,Female,Human Resources,Recruiter,Gurugram,2021-06-28,Contract,360000,5,91.0,18,No,No,5.464750171115674,0
+48,Male,IT,Data Analyst,Pune,2022-01-10,Contract,1153000,4,92.9,21,Yes,No,4.9281314168377826,0
+25,Female,Sales,Account Manager,Chennai,2019-12-13,Contract,828000,4,97.9,21,Yes,No,7.006160164271047,0
+47,Female,Marketing,Digital Marketing Analyst,New Delhi,2023-03-20,Contract,609000,4,92.8,53,Yes,No,3.7399041752224504,0
+56,Male,Finance,Financial Analyst,New Delhi,2019-05-01,Full-Time,733000,3,88.5,52,No,Yes,7.624914442162902,1
+45,Female,Sales,Sales Executive,Chennai,2021-05-10,Full-Time,550000,3,92.4,13,No,No,5.598904859685147,0
+21,Male,Marketing,Content Strategist,Gurugram,2020-12-01,Part-Time,616000,3,100.0,52,Yes,No,6.036960985626283,0
+23,Female,Human Resources,Recruiter,Pune,2025-03-25,Full-Time,473000,3,92.3,48,No,No,1.7248459958932238,0
+39,Male,Sales,Sales Manager,New Delhi,2019-07-01,Full-Time,692000,5,98.2,44,Yes,No,7.457905544147844,0
+40,Male,Finance,Finance Manager,Hyderabad,2026-05-12,Full-Time,975000,3,92.0,42,No,No,0.5941136208076659,0
+31,Male,IT,Software Engineer,Pune,2020-07-07,Contract,931000,2,94.2,54,No,No,6.439425051334703,0
+52,Female,Operations,Process Associate,Gurugram,2025-01-05,Contract,571000,3,96.6,2,No,No,1.9411362080766599,0
+51,Female,Marketing,Content Strategist,Gurugram,2021-03-29,Contract,645000,4,92.0,53,No,No,5.713894592744696,0
+53,Female,Operations,Operations Manager,New Delhi,2023-12-06,Part-Time,772000,2,84.6,59,Yes,No,3.025325119780972,0
+37,Female,Unknown,It Support Specialist,Gurugram,2025-12-15,Full-Time,903000,4,88.4,43,No,No,0.999315537303217,0
+47,Female,Marketing,Marketing Executive,Bengaluru,2019-09-09,Full-Time,437000,5,92.7,11,Yes,No,7.266255989048597,0
+57,Male,IT,Software Engineer,Pune,2017-08-03,Contract,1115000,4,97.4,29,Yes,No,9.366187542778919,0
+58,Male,Finance,Financial Analyst,Gurugram,2020-09-15,Contract,835000,4,88.7,33,Yes,No,6.247775496235455,0
+36,Female,Finance,Financial Analyst,Pune,2019-12-18,Part-Time,596000,5,100.0,50,No,No,6.992470910335387,0
+31,Female,Human Resources,Hr Business Partner,Bengaluru,2022-02-20,Contract,529000,3,87.9,49,Yes,No,4.815879534565366,0
+39,Female,Finance,Accountant,Hyderabad,2020-07-19,Full-Time,813000,4,94.0,30,Yes,No,6.406570841889117,0
+30,Male,Marketing,Content Strategist,New Delhi,2019-06-02,Contract,594000,3,100.0,32,No,Yes,7.537303216974675,1
+42,Female,Sales,Sales Manager,Mumbai,2025-02-22,Contract,848000,4,89.9,14,Yes,Yes,1.809719370294319,1
+40,Female,Marketing,Content Strategist,Bengaluru,2026-11-29,Full-Time,530000,3,92.9,25,No,Yes,0.04380561259411362,1
+34,Male,Human Resources,Hr Business Partner,Chennai,2020-01-18,Full-Time,441000,3,95.8,8,No,No,6.907597535934292,0
+33,Male,Operations,Process Associate,Hyderabad,2023-10-20,Part-Time,440000,3,95.5,35,No,No,3.154004106776181,0
+31,Male,Marketing,Digital Marketing Analyst,Lucknow,2026-09-28,Full-Time,612500,4,92.4,32,No,No,0.2135523613963039,0
+23,Male,Human Resources,Recruiter,Hyderabad,2024-03-07,Contract,358000,4,95.0,18,No,No,2.7734428473648185,0
+32,Male,Marketing,Digital Marketing Analyst,Lucknow,2021-10-15,Full-Time,749000,1,92.6,45,Yes,No,5.166324435318275,0
+23,Female,Operations,Process Associate,Lucknow,2020-08-30,Contract,417000,4,88.9,46,No,No,6.291581108829569,0
+37,Female,Operations,Operations Analyst,Pune,2017-02-14,Contract,475000,2,91.5,20,No,Yes,9.831622176591376,1
+38,Male,Human Resources,Unspecified,Mumbai,2020-10-31,Contract,524000,2,92.1,5,Yes,Yes,6.121834360027378,1
+59,Male,Marketing,Content Strategist,Hyderabad,2022-04-20,Contract,757000,4,89.1,36,No,No,4.654346338124572,0
+30,Female,Human Resources,Hr Executive,New Delhi,2019-07-02,Full-Time,654000,4,96.0,47,Yes,No,7.455167693360712,0
+58,Female,Sales,Account Manager,Gurugram,2024-02-11,Contract,579000,4,85.3,19,No,No,2.841889117043121,0
+53,Male,Marketing,Content Strategist,Pune,2023-08-17,Full-Time,694000,3,97.1,32,No,No,3.3292265571526354,0
+40,Female,Operations,Operations Manager,Gurugram,2020-10-16,Full-Time,509000,3,88.4,35,No,No,6.16290212183436,0
+48,Female,Operations,Operations Analyst,Mumbai,2024-04-04,Part-Time,622000,3,91.4,33,Yes,No,2.6967830253251197,0
+31,Unknown,IT,It Support Specialist,Lucknow,2025-09-08,Full-Time,739000,4,90.4,7,No,No,1.267624914442163,0
+27,Female,Operations,Operations Analyst,New Delhi,2018-12-02,Full-Time,586000,3,96.7,36,No,No,8.035592060232718,0
+55,Female,Sales,Account Manager,Bengaluru,2023-10-29,Full-Time,474000,3,93.8,53,No,No,3.1293634496919918,0
+27,Male,IT,Software Engineer,Mumbai,2022-09-05,Full-Time,975000,3,96.8,0,Yes,No,4.276522929500342,0
+37,Female,Sales,Sales Manager,Chennai,2018-08-27,Part-Time,539000,3,88.1,27,Yes,No,8.301163586584531,0
+59,Female,Operations,Operations Analyst,New Delhi,2020-05-25,Part-Time,748000,3,79.6,7,No,No,6.5571526351813825,0
+46,Male,Finance,Financial Analyst,Bengaluru,2022-01-04,Part-Time,519000,3,84.7,38,Yes,No,4.944558521560575,0
+29,Female,IT,Software Engineer,Mumbai,2024-08-23,Full-Time,1182000,2,92.2,38,No,No,2.3107460643394937,0
+55,Female,Sales,Sales Manager,Gurugram,2024-10-04,Contract,726000,3,94.7,47,Yes,No,2.195756331279945,0
+39,Female,Operations,Process Associate,New Delhi,2026-02-08,Part-Time,614000,3,92.3,54,Yes,No,0.8487337440109514,0
+43,Female,Marketing,Content Strategist,Pune,2026-08-16,Contract,679000,2,92.2,41,Yes,No,0.33127994524298426,0
+27,Male,Sales,Sales Executive,Mumbai,2018-09-29,Contract,567000,3,92.4,49,No,No,8.210814510609172,0
+59,Female,Marketing,Content Strategist,Lucknow,2018-03-05,Contract,1020000,3,90.9,28,Yes,No,8.780287474332649,0
+29,Male,Operations,Operations Analyst,Chennai,2022-09-22,Full-Time,586000,3,89.6,54,Yes,No,4.229979466119096,0
+37,Male,Operations,Operations Manager,Bengaluru,2021-08-25,Part-Time,547000,2,93.1,36,No,No,5.305954825462012,0
+40,Female,Finance,Finance Manager,Bengaluru,2024-12-10,Full-Time,923000,4,87.3,14,Yes,No,2.0123203285420943,0
+37,Female,Operations,Operations Analyst,New Delhi,2023-01-20,Part-Time,448000,2,93.3,16,Yes,No,3.9014373716632442,0
+50,Male,IT,It Support Specialist,Bengaluru,2023-03-09,Full-Time,1216000,3,99.4,39,Yes,No,3.7700205338809036,0
+55,Male,Finance,Accountant,Lucknow,2025-09-07,Part-Time,669000,2,91.7,36,Yes,No,1.270362765229295,0
+25,Female,Marketing,Content Strategist,New Delhi,2024-01-12,Full-Time,392000,3,91.8,23,No,Yes,2.924024640657084,1
+39,Male,Operations,Process Associate,Mumbai,2025-02-09,Full-Time,673000,4,92.4,20,Yes,No,1.8453114305270362,0
+48,Female,Sales,Sales Executive,Gurugram,2019-04-03,Part-Time,865000,5,92.4,40,Yes,No,7.701574264202601,0
+23,Male,IT,Data Analyst,New Delhi,2022-11-28,Full-Time,854000,3,87.6,56,No,No,4.046543463381246,0
+31,Female,Human Resources,Recruiter,Mumbai,2019-08-01,Contract,323000,5,99.4,41,Yes,No,7.3730321697467485,0
+59,Female,Human Resources,Hr Executive,Hyderabad,2026-03-04,Full-Time,618000,5,96.2,48,Yes,No,0.783025325119781,0
+39,Male,Finance,Accountant,Mumbai,2023-05-25,Part-Time,721000,1,92.0,35,No,Yes,3.5592060232717317,1
+46,Male,Operations,Operations Manager,Pune,2019-03-31,Full-Time,574000,3,91.2,55,No,No,7.709787816563997,0
+41,Male,Finance,Financial Analyst,Mumbai,2024-12-27,Full-Time,447000,3,89.8,33,No,No,1.9657768651608487,0
+44,Male,IT,It Support Specialist,Hyderabad,2022-07-31,Full-Time,989000,4,94.1,26,No,Yes,4.375085557837098,1
+51,Male,IT,Data Analyst,New Delhi,2023-01-15,Full-Time,957000,4,91.9,39,No,No,3.915126625598905,0
+35,Male,Marketing,Digital Marketing Analyst,Lucknow,2022-12-30,Contract,724000,3,100.0,20,Yes,No,3.9589322381930185,0
+28,Female,Finance,Finance Manager,Gurugram,2022-08-31,Full-Time,550000,2,100.0,49,No,No,4.290212183436003,0
+47,Male,IT,Software Engineer,New Delhi,2017-01-25,Full-Time,1103000,4,97.3,39,No,No,9.886379192334017,0
+56,Female,Marketing,Content Strategist,Hyderabad,2026-01-14,Full-Time,535000,3,94.9,51,No,No,0.917180013689254,0
+44,Female,Marketing,Content Strategist,Bengaluru,2025-10-15,Contract,487000,3,98.3,55,Yes,No,1.1663244353182751,0
+36,Male,Marketing,Marketing Executive,Lucknow,2024-12-20,Part-Time,498000,3,93.4,34,No,No,1.9849418206707734,0
+46,Female,Human Resources,Hr Business Partner,Hyderabad,2022-04-26,Contract,656000,1,93.5,10,Yes,No,4.63791923340178,0
+33,Non-binary,Human Resources,Recruiter,Pune,2026-02-21,Part-Time,576000,3,94.0,9,No,No,0.813141683778234,0
+25,Female,Sales,Sales Manager,Hyderabad,2019-12-09,Contract,647000,4,96.3,60,No,Yes,7.017111567419575,1
+45,Male,IT,Data Analyst,Mumbai,2021-06-23,Part-Time,944000,4,83.3,48,Yes,No,5.478439425051334,0
+31,Male,Human Resources,Hr Business Partner,New Delhi,2025-01-24,Part-Time,548000,3,89.1,45,Yes,Yes,1.88911704312115,1
+37,Female,Finance,Finance Manager,Mumbai,2019-07-15,Contract,626000,5,96.9,19,No,No,7.4195756331279945,0
+40,Female,Marketing,Content Strategist,Gurugram,2021-09-04,Part-Time,576000,3,100.0,59,No,No,5.278576317590692,0
+55,Male,Human Resources,Hr Executive,Bengaluru,2023-09-13,Part-Time,429000,3,84.8,44,Yes,No,3.2553045859000687,0
+21,Female,IT,It Support Specialist,Pune,2022-08-07,Contract,1126000,5,95.3,37,No,No,4.355920602327173,0
+42,Female,Unknown,Digital Marketing Analyst,Hyderabad,2021-06-16,Part-Time,519000,3,83.2,51,Yes,Yes,5.49760438056126,1
+40,Male,Marketing,Digital Marketing Analyst,New Delhi,2024-11-01,Full-Time,732000,3,99.7,16,Yes,No,2.1190965092402463,0
+40,Male,IT,It Support Specialist,Hyderabad,2022-02-28,Full-Time,797000,4,90.4,33,Yes,No,4.7939767282683095,0
+29,Female,IT,Software Engineer,Lucknow,2024-08-03,Part-Time,556000,3,100.0,20,Yes,Yes,2.3655030800821355,1
+49,Female,Human Resources,Hr Executive,Chennai,2024-03-15,Part-Time,505000,4,99.9,47,Yes,No,2.751540041067762,0
+46,Male,IT,Data Analyst,Hyderabad,2025-07-17,Part-Time,413000,3,93.6,19,Yes,No,1.4127310061601643,0
+47,Male,Marketing,Marketing Executive,Lucknow,2018-05-18,Part-Time,743000,2,83.9,4,No,No,8.577686516084873,0
+21,Male,Marketing,Marketing Executive,Bengaluru,2020-12-01,Contract,569000,2,99.2,45,Yes,No,6.036960985626283,0
+21,Female,Sales,Sales Executive,Bengaluru,2020-05-27,Part-Time,545000,4,86.8,41,Yes,Yes,6.551676933607118,1
+34,Male,Sales,Account Manager,Bengaluru,2026-09-29,Part-Time,654000,3,87.9,48,No,Yes,0.2108145106091718,1
+37,Female,Human Resources,Recruiter,Hyderabad,2017-05-30,Part-Time,574000,5,96.0,23,No,No,9.544147843942506,0
+24,Male,Operations,Operations Analyst,Lucknow,2023-09-22,Contract,812000,4,97.3,57,Yes,No,3.2306639288158796,0
+34,Female,Finance,Financial Analyst,Pune,2017-04-26,Contract,845000,3,95.2,60,No,Yes,9.637234770704996,1
+56,Female,Operations,Operations Manager,Chennai,2017-04-02,Full-Time,781000,3,92.0,11,No,No,9.702943189596168,0
+35,Male,Operations,Process Associate,New Delhi,2017-08-24,Full-Time,556000,3,96.5,8,Yes,No,9.308692676249144,0
+40,Female,Marketing,Marketing Executive,Pune,2025-06-27,Part-Time,859000,3,89.5,46,No,No,1.4674880219028064,0
+39,Female,Human Resources,Hr Executive,Bengaluru,2017-05-05,Contract,457000,4,93.8,51,Yes,No,9.612594113620808,0
+55,Male,IT,Data Analyst,Hyderabad,2022-05-06,Contract,884000,4,97.5,44,No,Yes,4.610540725530458,1
+32,Male,Sales,Sales Manager,Mumbai,2018-11-12,Part-Time,445000,5,98.6,39,Yes,No,8.09034907597536,0
+43,Male,Operations,Unspecified,Hyderabad,2021-03-19,Part-Time,586000,2,80.3,30,Yes,Yes,5.7412731006160165,1
+43,Male,Sales,Sales Executive,Bengaluru,2026-09-10,Full-Time,773000,5,95.6,44,Yes,Yes,0.26283367556468173,1
+54,Female,Finance,Accountant,Mumbai,2022-09-13,Part-Time,766000,4,93.0,57,No,No,4.254620123203286,0
+48,Male,Finance,Finance Manager,Mumbai,2023-05-05,Part-Time,1061000,3,93.2,13,No,Yes,3.6139630390143735,1
+50,Male,Unknown,Recruiter,Chennai,2017-04-30,Contract,445000,3,94.7,60,Yes,No,9.626283367556468,0
+27,Male,Human Resources,Hr Business Partner,Gurugram,2017-09-02,Contract,546000,4,99.6,41,No,No,9.284052019164955,0
+51,Female,Operations,Operations Manager,Mumbai,2017-07-13,Contract,653000,3,92.2,12,Yes,Yes,9.423682409308693,1
+57,Male,Sales,Account Manager,Mumbai,2023-01-30,Contract,611000,3,89.9,17,No,Yes,3.8740588637919235,1
+56,Male,Sales,Sales Executive,Gurugram,2026-05-09,Part-Time,685000,4,97.5,52,No,No,0.6023271731690623,0
+40,Male,Marketing,Marketing Executive,Lucknow,2021-04-23,Full-Time,639000,3,87.6,30,No,No,5.645448323066393,0
+22,Male,Sales,Account Manager,Pune,2024-03-11,Contract,597000,4,92.4,32,Yes,No,2.7624914442162902,0
+50,Female,Finance,Accountant,Hyderabad,2024-10-09,Contract,698000,3,90.2,40,No,No,2.1820670773442847,0
+34,Male,IT,Software Engineer,New Delhi,2024-04-17,Full-Time,784000,5,88.3,30,Yes,No,2.6611909650924024,0
+40,Male,IT,It Support Specialist,Pune,2017-08-16,Full-Time,771000,4,89.7,5,No,No,9.330595482546201,0
+34,Non-binary,Human Resources,Recruiter,Chennai,2021-07-14,Full-Time,529000,3,97.1,33,Yes,No,5.420944558521561,0
+36,Female,Operations,Operations Analyst,Lucknow,2022-02-14,Part-Time,576000,4,93.1,25,Yes,No,4.832306639288158,0
+55,Male,IT,Data Analyst,Hyderabad,2025-09-21,Contract,920000,4,94.6,25,Yes,No,1.2320328542094456,0
+41,Male,Human Resources,Hr Business Partner,Pune,2024-05-31,Full-Time,524000,3,96.3,50,Yes,No,2.54072553045859,0
+37,Female,IT,It Support Specialist,Mumbai,2017-10-16,Part-Time,593000,5,94.4,17,Yes,No,9.163586584531142,0
